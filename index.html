@@ -1,0 +1,1501 @@
+<!DOCTYPE html>
+<html lang="zh-CN" class="" data-qb-installed="true" data-trae-theme="light"><head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>《游子行迹》个人成长号重塑方案</title>
+<style>
+  @font-face { font-family: 'Lora'; src: url('./_shared/fonts/Lora-Regular.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+  @font-face { font-family: 'Lora'; src: url('./_shared/fonts/Lora-Bold.ttf') format('truetype'); font-weight: 700; font-style: normal; font-display: swap; }
+  @font-face { font-family: 'Lora'; src: url('./_shared/fonts/Lora-Italic.ttf') format('truetype'); font-weight: 400; font-style: italic; font-display: swap; }
+  @font-face { font-family: 'Lora'; src: url('./_shared/fonts/Lora-BoldItalic.ttf') format('truetype'); font-weight: 700; font-style: italic; font-display: swap; }
+  @font-face { font-family: 'WorkSans'; src: url('./_shared/fonts/WorkSans-Regular.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+  @font-face { font-family: 'WorkSans'; src: url('./_shared/fonts/WorkSans-Bold.ttf') format('truetype'); font-weight: 700; font-style: normal; font-display: swap; }
+  @font-face { font-family: 'WorkSans'; src: url('./_shared/fonts/WorkSans-Italic.ttf') format('truetype'); font-weight: 400; font-style: italic; font-display: swap; }
+  @font-face { font-family: 'IBMPlexMono'; src: url('./_shared/fonts/IBMPlexMono-Regular.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+  @font-face { font-family: 'IBMPlexMono'; src: url('./_shared/fonts/IBMPlexMono-Bold.ttf') format('truetype'); font-weight: 700; font-style: normal; font-display: swap; }
+
+  :root {
+    --bg: #FAF6EE;
+    --bg2: #F1E9D9;
+    --ink: #2A2620;
+    --muted: #6F6557;
+    --rule: #E4D9C4;
+    --accent: #B8503A;
+    --accent2: #4E7355;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    background: var(--bg);
+    color: var(--ink);
+    font-family: 'WorkSans', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+    font-size: 16px;
+    line-height: 1.75;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .wrap {
+    max-width: 860px;
+    margin: 0 auto;
+    padding: 0 1.5rem;
+  }
+
+  /* ---------- HERO ---------- */
+  .hero {
+    position: relative;
+    min-height: 88vh;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+    border-bottom: 1px solid var(--rule);
+  }
+  .hero-img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0.92;
+  }
+  .hero::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(180deg, rgba(250,246,238,0.55) 0%, rgba(250,246,238,0.35) 40%, rgba(250,246,238,0.92) 100%);
+  }
+  .hero-inner {
+    position: relative;
+    z-index: 2;
+    width: 100%;
+  }
+  .hero-kicker {
+    font-family: 'IBMPlexMono', monospace;
+    font-size: 0.78rem;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin-bottom: 1.2rem;
+  }
+  .hero h1 {
+    font-family: 'Lora', 'Noto Serif SC', 'Songti SC', serif;
+    font-weight: 700;
+    font-size: clamp(2.4rem, 6vw, 3.8rem);
+    line-height: 1.12;
+    letter-spacing: -0.01em;
+    margin-bottom: 1rem;
+    color: var(--ink);
+  }
+  .hero h1 .em { font-style: italic; font-weight: 400; color: var(--accent); }
+  .hero-sub {
+    font-family: 'Lora', serif;
+    font-style: italic;
+    font-size: 1.2rem;
+    color: var(--muted);
+    max-width: 38ch;
+    line-height: 1.6;
+  }
+  .hero-meta {
+    margin-top: 2.4rem;
+    display: flex;
+    gap: 2rem;
+    flex-wrap: wrap;
+    font-family: 'IBMPlexMono', monospace;
+    font-size: 0.8rem;
+    color: var(--muted);
+  }
+  .hero-meta span b { color: var(--ink); font-weight: 700; }
+
+  /* ---------- SECTION ---------- */
+  section { padding: 4.5rem 0; border-bottom: 1px solid var(--rule); }
+  section:last-of-type { border-bottom: none; }
+
+  .sec-head { margin-bottom: 2.2rem; }
+  .sec-num {
+    font-family: 'IBMPlexMono', monospace;
+    font-size: 0.78rem;
+    letter-spacing: 0.18em;
+    color: var(--accent);
+    margin-bottom: 0.6rem;
+    display: block;
+  }
+  h2 {
+    font-family: 'Lora', 'Noto Serif SC', serif;
+    font-weight: 700;
+    font-size: 2rem;
+    line-height: 1.2;
+    color: var(--ink);
+    margin-bottom: 0.8rem;
+  }
+  h2 .em { font-style: italic; font-weight: 400; color: var(--accent2); }
+  .sec-lead {
+    font-family: 'Lora', serif;
+    font-style: italic;
+    font-size: 1.12rem;
+    color: var(--muted);
+    line-height: 1.6;
+  }
+
+  h3 {
+    font-family: 'Lora', serif;
+    font-weight: 700;
+    font-size: 1.28rem;
+    color: var(--ink);
+    margin-bottom: 0.5rem;
+  }
+
+  p { margin-bottom: 1.1rem; }
+  p:last-child { margin-bottom: 0; }
+
+  mark.key { background: none; color: var(--accent); font-weight: 600; }
+
+  /* ---------- CALLOUT ---------- */
+  .callout {
+    background: var(--bg2);
+    border-left: 4px solid var(--accent2);
+    padding: 1.6rem 1.8rem;
+    border-radius: 0 6px 6px 0;
+    margin: 2rem 0;
+  }
+  .callout .label {
+    font-family: 'IBMPlexMono', monospace;
+    font-size: 0.72rem;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--accent2);
+    margin-bottom: 0.5rem;
+    display: block;
+  }
+  .callout p { font-family: 'Lora', serif; font-size: 1.15rem; line-height: 1.65; margin: 0; color: var(--ink); }
+
+  /* ---------- POSITIONING BAND ---------- */
+  .pos-band {
+    background: var(--ink);
+    color: var(--bg);
+    padding: 3.5rem 2rem;
+    border-radius: 10px;
+    text-align: center;
+    margin: 1.5rem 0;
+  }
+  .pos-band .tag {
+    font-family: 'IBMPlexMono', monospace;
+    font-size: 0.74rem;
+    letter-spacing: 0.2em;
+    color: var(--accent);
+    margin-bottom: 1rem;
+  }
+  .pos-band .stmt {
+    font-family: 'Lora', 'Noto Serif SC', serif;
+    font-size: clamp(1.4rem, 3.5vw, 1.9rem);
+    line-height: 1.5;
+    font-weight: 400;
+  }
+  .pos-band .stmt b { color: #E8C77A; font-weight: 700; }
+  .pos-band .stmt .em { font-style: italic; color: var(--bg); opacity: 0.85; }
+
+  /* ---------- NAME CARDS ---------- */
+  .name-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1.4rem; margin: 1.5rem 0; }
+  .name-card {
+    background: var(--bg2);
+    border: 1px solid var(--rule);
+    border-radius: 8px;
+    padding: 1.6rem 1.5rem;
+    position: relative;
+    transition: transform 0.2s;
+  }
+  .name-card.recommend {
+    border: 2px solid var(--accent);
+    background: #FBF1EC;
+  }
+  .name-card .badge {
+    position: absolute;
+    top: -0.7rem;
+    left: 1.2rem;
+    background: var(--accent);
+    color: var(--bg);
+    font-family: 'IBMPlexMono', monospace;
+    font-size: 0.68rem;
+    letter-spacing: 0.1em;
+    padding: 0.2rem 0.7rem;
+    border-radius: 20px;
+  }
+  .name-card .school {
+    font-family: 'IBMPlexMono', monospace;
+    font-size: 0.72rem;
+    letter-spacing: 0.12em;
+    color: var(--accent2);
+    text-transform: uppercase;
+    margin-bottom: 0.5rem;
+  }
+  .name-card h3 { font-size: 1.7rem; margin-bottom: 0.3rem; }
+  .name-card .cn-sub { font-family: 'Lora', serif; font-style: italic; color: var(--muted); font-size: 0.95rem; margin-bottom: 0.9rem; }
+  .name-card p { font-size: 0.93rem; line-height: 1.6; color: var(--muted); margin-bottom: 0; }
+
+  /* ---------- COLUMN ARCHITECTURE ---------- */
+  .col-list { display: flex; flex-direction: column; gap: 1rem; margin: 1.5rem 0; }
+  .col-item {
+    display: grid;
+    grid-template-columns: 64px 1fr auto;
+    gap: 1.2rem;
+    align-items: start;
+    background: var(--bg2);
+    border: 1px solid var(--rule);
+    border-radius: 8px;
+    padding: 1.4rem 1.5rem;
+  }
+  .col-item .idx {
+    font-family: 'Lora', serif;
+    font-style: italic;
+    font-size: 2.4rem;
+    color: var(--accent);
+    line-height: 1;
+  }
+  .col-item .body h3 { margin-bottom: 0.3rem; }
+  .col-item .body .en { font-family: 'IBMPlexMono', monospace; font-size: 0.74rem; color: var(--accent2); letter-spacing: 0.08em; margin-bottom: 0.6rem; display: block; }
+  .col-item .body p { font-size: 0.92rem; color: var(--muted); margin: 0; }
+  .col-item .freq {
+    font-family: 'IBMPlexMono', monospace;
+    font-size: 0.72rem;
+    color: var(--muted);
+    text-align: right;
+    white-space: nowrap;
+    border-left: 1px solid var(--rule);
+    padding-left: 1.2rem;
+  }
+  .col-item .freq b { color: var(--accent); font-size: 0.9rem; display: block; }
+
+  .series-band {
+    margin-top: 1.4rem;
+    background: var(--ink);
+    color: var(--bg);
+    border-radius: 8px;
+    padding: 1.6rem 1.8rem;
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 1.4rem;
+    align-items: center;
+  }
+  .series-band .stamp {
+    font-family: 'Lora', serif;
+    font-style: italic;
+    font-size: 1.6rem;
+    color: #E8C77A;
+    border: 2px dashed #E8C77A;
+    padding: 0.7rem 1rem;
+    border-radius: 6px;
+    line-height: 1.1;
+    text-align: center;
+  }
+  .series-band .stamp small { display: block; font-family: 'IBMPlexMono', monospace; font-size: 0.6rem; letter-spacing: 0.15em; color: var(--bg); opacity: 0.6; margin-top: 0.3rem; }
+  .series-band p { margin: 0; font-size: 0.95rem; line-height: 1.6; color: var(--bg); opacity: 0.92; }
+  .series-band p b { color: #E8C77A; }
+
+  /* ---------- PRINCIPLES ---------- */
+  .princ-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1rem; margin: 1.5rem 0; }
+  .princ {
+    border-top: 2px solid var(--accent);
+    padding: 1.1rem 0.3rem 0.3rem;
+  }
+  .princ .rule { font-family: 'Lora', serif; font-size: 1.18rem; font-weight: 700; margin-bottom: 0.3rem; }
+  .princ .rule .gt { color: var(--accent); font-style: italic; font-weight: 400; }
+  .princ p { font-size: 0.88rem; color: var(--muted); margin: 0; line-height: 1.55; }
+
+  /* ---------- DIAGRAMS ---------- */
+  .diagram { margin: 2rem 0; text-align: center; }
+  .diagram .mermaid {
+    background: var(--bg2);
+    border: 1px solid var(--rule);
+    border-radius: 8px;
+    padding: 1.5rem;
+    display: flex;
+    justify-content: center;
+  }
+  .diagram figcaption { font-size: 0.82rem; color: var(--muted); margin-top: 0.6rem; font-family: 'Lora', serif; font-style: italic; }
+
+  .chart-figure { margin: 2rem 0; }
+  .chart-figure figcaption { font-size: 0.95rem; font-weight: 700; color: var(--ink); margin-bottom: 0.3rem; font-family: 'Lora', serif; }
+  .chart-figure .cap-sub { font-size: 0.8rem; color: var(--muted); margin-bottom: 0.9rem; font-style: italic; font-family: 'Lora', serif; }
+  .chart-figure .chart-box { background: var(--bg2); border: 1px solid var(--rule); border-radius: 8px; padding: 1.2rem; }
+
+  /* ---------- TIMELINE / FIRST BATCH ---------- */
+  .batch-list { display: flex; flex-direction: column; gap: 0.9rem; margin: 1.5rem 0; }
+  .batch-item {
+    display: grid;
+    grid-template-columns: 90px 1fr;
+    gap: 1.2rem;
+    padding: 1.1rem 0;
+    border-bottom: 1px solid var(--rule);
+  }
+  .batch-item:last-child { border-bottom: none; }
+  .batch-item .ver {
+    font-family: 'IBMPlexMono', monospace;
+    font-size: 0.95rem;
+    color: var(--accent);
+    font-weight: 700;
+  }
+  .batch-item .ver small { display: block; color: var(--muted); font-weight: 400; font-size: 0.7rem; margin-top: 0.2rem; }
+  .batch-item .desc h4 { font-family: 'Lora', serif; font-size: 1.05rem; font-weight: 700; margin-bottom: 0.3rem; }
+  .batch-item .desc .col-tag { font-family: 'IBMPlexMono', monospace; font-size: 0.7rem; color: var(--accent2); letter-spacing: 0.08em; margin-bottom: 0.4rem; display: inline-block; }
+  .batch-item .desc p { font-size: 0.9rem; color: var(--muted); margin: 0; line-height: 1.55; }
+
+  /* ---------- CHECKLIST ---------- */
+  .check-list { list-style: none; margin: 1.5rem 0; }
+  .check-list li {
+    padding: 0.7rem 0 0.7rem 2rem;
+    border-bottom: 1px dashed var(--rule);
+    position: relative;
+    font-size: 0.95rem;
+  }
+  .check-list li:last-child { border-bottom: none; }
+  .check-list li::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 1.05rem;
+    width: 14px;
+    height: 14px;
+    border: 2px solid var(--accent2);
+    border-radius: 3px;
+  }
+  .check-list li b { color: var(--ink); font-weight: 700; }
+  .check-list li .note { color: var(--muted); font-size: 0.85rem; }
+
+  /* ---------- TABLE ---------- */
+  .table-wrap { overflow-x: auto; max-height: 600px; overflow-y: auto; margin: 1.5rem 0; border: 1px solid var(--rule); border-radius: 8px; }
+  table { width: 100%; border-collapse: collapse; min-width: 520px; background: var(--bg); }
+  th { background: var(--bg2); text-align: left; padding: 0.8rem 1rem; font-family: 'Lora', serif; font-size: 0.9rem; color: var(--ink); border-bottom: 2px solid var(--rule); }
+  td { padding: 0.75rem 1rem; border-bottom: 1px solid var(--rule); font-size: 0.9rem; color: var(--muted); vertical-align: top; }
+  tr:last-child td { border-bottom: none; }
+  td b { color: var(--ink); }
+
+  /* ---------- FOOTER ---------- */
+  footer { background: var(--ink); color: var(--bg); padding: 3rem 0 2.5rem; margin-top: 0; }
+  footer .wrap { text-align: center; }
+  footer .end-mark { font-family: 'Lora', serif; font-style: italic; font-size: 1.5rem; color: #E8C77A; margin-bottom: 0.5rem; }
+  footer .end-note { font-size: 0.88rem; opacity: 0.7; max-width: 46ch; margin: 0 auto 1.5rem; line-height: 1.6; }
+  footer .meta-line { font-family: 'IBMPlexMono', monospace; font-size: 0.72rem; opacity: 0.5; letter-spacing: 0.1em; }
+
+  /* ---------- RESPONSIVE ---------- */
+  @media (max-width: 680px) {
+    .name-grid, .princ-grid { grid-template-columns: 1fr; }
+    .col-item { grid-template-columns: 48px 1fr; }
+    .col-item .freq { grid-column: 1 / -1; border-left: none; border-top: 1px solid var(--rule); padding-left: 0; padding-top: 0.6rem; text-align: left; }
+    .series-band { grid-template-columns: 1fr; text-align: center; }
+    .batch-item { grid-template-columns: 1fr; gap: 0.4rem; }
+    .hero { min-height: 78vh; }
+    section { padding: 3.2rem 0; }
+  }
+</style>
+<style id="trae-panel-enter-style">
+        @keyframes trae-panel-enter {
+          from { opacity: 0; transform: scale(0.95); }
+          to { opacity: 1; transform: scale(1); }
+        }
+      </style><script>document.documentElement.setAttribute('data-trae-theme', "light");window.__TRAE_DISABLE_LEGACY_ADD_TO_CHAT__=true;</script><style data-trae-edit-ui="true" id="trae-previewer-tools-styles">:root {
+  --trae-layer-image-download: 89990;
+  --trae-layer-browser-inspect-overlay: 90000;
+  --trae-layer-browser-inspect-highlight: 90010;
+  --trae-layer-browser-inspect-action: 90020;
+  --trae-layer-text-selection-action: 90030;
+  --trae-layer-edit-tooltip: 100095;
+}
+:root,
+[data-trae-theme='dark'] {
+  --trae-bg-base-default: #171717;
+  --trae-bg-menu: #222427;
+  --trae-bg-overlay-l1: rgba(255, 255, 255, 0.04);
+  --trae-bg-overlay-l2: rgba(255, 255, 255, 0.08);
+  --trae-bg-overlay-l3: rgba(255, 255, 255, 0.12);
+  --trae-bg-overlay-l4: rgba(255, 255, 255, 0.16);
+  --trae-bg-invert: #f5f9fe;
+  --trae-bg-invert-hover: #e8ecf0;
+  --trae-bg-invert-active: #dce0e4;
+  --trae-bg-invert-disabled: rgba(224, 226, 242, 0.12);
+  --trae-border-l1: #e0e2f217;
+  --trae-border-l2: rgba(255, 255, 255, 0.12);
+  --trae-border-l3: rgba(255, 255, 255, 0.08);
+  --trae-border-neutral-l3: rgba(229, 229, 229, 0.20);
+  --trae-border-brand: #6a6fff;
+  --trae-text-default: #f5f9fe;
+  --trae-text-default-hover: #f5f9fe;
+  --trae-text-default-active: #f5f9fe;
+  --trae-text-secondary: rgba(245, 249, 254, 0.5);
+  --trae-text-tertiary: rgba(245, 249, 254, 0.4);
+  --trae-text-disabled: #666b75;
+  --trae-text-onaccent: #222427;
+  --trae-icon-default: #f5f9fe;
+  --trae-icon-secondary: rgba(245, 249, 254, 0.5);
+  --trae-icon-brand: #6a6fff;
+  --trae-icon-onaccent: #222427;
+  --trae-status-success: #22c55e;
+  --trae-status-primary: #3b82f6;
+  --trae-status-primary-default: #387bff;
+  --trae-status-primary-surface-l1: rgba(53, 121, 255, 0.18);
+  --trae-status-success-default: #33c192;
+  --trae-status-success-surface-l1: rgba(0, 165, 110, 0.18);
+  --trae-status-error-default: #f65a5a;
+  --trae-status-error-surface-l1: rgba(246, 70, 70, 0.18);
+  --trae-annotation-marker-bg: #4b3fe3;
+  --trae-annotation-marker-text: #ffffff;
+  --trae-annotation-region-border: var(--trae-status-primary-default);
+  --trae-region-outside-mask-bg: rgba(0, 0, 0, 0.32);
+  --trae-annotation-rect-border: var(--trae-status-error-default);
+  --trae-annotation-arrow-anchor-bg: var(--trae-status-primary-default);
+  --trae-panel-shadow: 0px 6px 24px -1px rgba(0, 0, 0, 0.16);
+  --trae-floating-shadow: 0px 2px 8px 0px rgba(0, 0, 0, 0.2);
+  --trae-shadow-elevation-50: 0 1px 2px -1px rgba(0, 0, 0, 0.45);
+  --trae-tab-active-shadow: 0px 1px 2px -1px rgba(0, 0, 0, 0.16);
+}
+
+[data-trae-theme='light'] {
+  --trae-bg-base-default: #fafafa;
+  --trae-bg-menu: #ffffff;
+  --trae-bg-overlay-l1: rgba(0, 0, 0, 0.04);
+  --trae-bg-overlay-l2: rgba(0, 0, 0, 0.06);
+  --trae-bg-overlay-l3: rgba(0, 0, 0, 0.08);
+  --trae-bg-overlay-l4: rgba(0, 0, 0, 0.12);
+  --trae-bg-invert: #1f2328;
+  --trae-bg-invert-hover: #32383f;
+  --trae-bg-invert-active: #444d56;
+  --trae-bg-invert-disabled: rgba(115, 115, 115, 0.20);
+  --trae-border-l1: rgba(0, 0, 0, 0.1);
+  --trae-border-l2: rgba(0, 0, 0, 0.12);
+  --trae-border-l3: rgba(0, 0, 0, 0.08);
+  --trae-border-neutral-l3: rgba(115, 115, 115, 0.36);
+  --trae-border-brand: #4b3fe3;
+  --trae-text-default: #1f2328;
+  --trae-text-default-hover: #111214;
+  --trae-text-default-active: #111214;
+  --trae-text-secondary: rgba(31, 35, 40, 0.5);
+  --trae-text-tertiary: rgba(31, 35, 40, 0.4);
+  --trae-text-disabled: #a1a1a1;
+  --trae-text-onaccent: #ffffff;
+  --trae-icon-default: #1f2328;
+  --trae-icon-secondary: rgba(31, 35, 40, 0.5);
+  --trae-icon-brand: #4b3fe3;
+  --trae-icon-onaccent: #ffffff;
+  --trae-status-success: #22c55e;
+  --trae-status-primary: #3b82f6;
+  --trae-status-primary-default: #2f74ff;
+  --trae-status-primary-surface-l1: rgba(47, 116, 255, 0.12);
+  --trae-status-success-default: #15a877;
+  --trae-status-success-surface-l1: rgba(64, 176, 139, 0.12);
+  --trae-status-error-default: #e8463a;
+  --trae-status-error-surface-l1: rgba(232, 70, 58, 0.12);
+  --trae-annotation-marker-bg: #4b3fe3;
+  --trae-annotation-marker-text: #ffffff;
+  --trae-annotation-region-border: var(--trae-status-primary-default);
+  --trae-region-outside-mask-bg: rgba(0, 0, 0, 0.18);
+  --trae-annotation-rect-border: var(--trae-status-error-default);
+  --trae-annotation-arrow-anchor-bg: var(--trae-status-primary-default);
+  --trae-panel-shadow: 0px 6px 24px -1px rgba(24, 24, 24, 0.06);
+  --trae-floating-shadow: 0px 2px 8px 0px rgba(24, 24, 24, 0.2);
+  --trae-shadow-elevation-50: 0 1px 2px -1px rgba(24, 24, 24, 0.08);
+  --trae-tab-active-shadow: 0px 1px 2px -1px rgba(24, 24, 24, 0.08);
+}
+
+@keyframes trae-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes trae-edit-bar-enter {
+  from {
+    opacity: 0;
+    transform: translateY(-4px) scale(0.98);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes trae-edit-bar-leave {
+  from {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+
+  to {
+    opacity: 0;
+    transform: translateY(-4px) scale(0.98);
+  }
+}
+
+@keyframes trae-edit-panel-leave {
+  from {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+
+  to {
+    opacity: 0;
+    transform: translateY(-4px) scale(0.98);
+  }
+}
+
+.trae-edit-mode-active:not(.trae-edit-mode-dragging) body *:not([data-trae-edit-ui]):not([data-trae-edit-ui] *) {
+  transition: none !important;
+  animation-play-state: paused !important;
+}
+
+.trae-edit-mode-reorder-hit-test [data-trae-edit-ui]:not(.trae-edit-pointer-shield),
+.trae-edit-mode-reorder-hit-test [data-trae-edit-ui]:not(.trae-edit-pointer-shield) * {
+  pointer-events: none !important;
+}
+
+.trae-browser-inspect-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: var(--trae-layer-browser-inspect-overlay);
+  pointer-events: auto;
+  background: transparent;
+}
+
+.trae-browser-inspect-highlight-box {
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: var(--trae-layer-browser-inspect-highlight);
+  display: none;
+}
+
+.trae-browser-inspect-highlight-tag {
+  position: absolute;
+  left: 0px;
+  top: 0px;
+  height: 18px;
+  padding: 0 6px;
+  box-sizing: border-box;
+  border-radius: 4px;
+  background-color: var(--trae-status-success-default);
+  color: var(--trae-text-onaccent);
+  font-size: 12px;
+  font-weight: 400;
+  display: none;
+  align-items: center;
+  z-index: var(--trae-layer-browser-inspect-action);
+}
+
+.trae-browser-inspect-highlight-box-show {
+  display: flex;
+}
+
+.trae-browser-inspect-highlight-tag.trae-browser-inspect-highlight-box-show {
+  display: none;
+}
+
+.trae-browser-inspect-select-button.trae-browser-inspect-highlight-box-show {
+  display: block !important;
+}
+
+.trae-browser-inspect-select-button {
+  position: absolute;
+  top: 0;
+  left: 0;
+  display: none;
+  z-index: var(--trae-layer-browser-inspect-action);
+}
+
+.trae-browser-inspect-select-highlight-box {
+  background: transparent !important;
+}
+
+.trae-browser-inspect-select-highlight-box .trae-browser-inspect-highlight-tag {
+  background-color: var(--trae-status-success-default);
+}
+
+.trae-add-to-chat-card {
+  display: block;
+  overflow: hidden;
+  background: var(--trae-bg-menu);
+  border: 1px solid var(--trae-border-l1);
+  border-radius: 8px;
+  box-shadow: var(--trae-floating-shadow);
+  transition:
+    width 0.25s cubic-bezier(0.4, 0, 0.2, 1),
+    height 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.trae-add-to-chat-content {
+  position: relative;
+  width: max-content;
+}
+
+.trae-fade-exit {
+  opacity: 0;
+  transition: opacity 0.15s ease-out;
+}
+
+.trae-fade-enter {
+  opacity: 1;
+  transition: opacity 0.2s ease-in;
+}
+
+.trae-buttons-view {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px;
+  background: transparent;
+}
+
+.trae-action-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 4px 8px;
+  background: transparent;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transform: none !important;
+  transition: none !important;
+  animation: none !important;
+}
+
+.trae-action-button:hover {
+  background: var(--trae-bg-overlay-l2);
+}
+
+.trae-action-button:active {
+  background: var(--trae-bg-overlay-l3);
+}
+
+.trae-action-button:focus-visible {
+  outline: 2px solid var(--trae-status-primary);
+  outline-offset: 1px;
+}
+
+.trae-action-button-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 16px;
+  height: 16px;
+  color: var(--trae-icon-default);
+  flex-shrink: 0;
+}
+
+.trae-action-button-title {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  font-size: 11px;
+  font-weight: 500;
+  line-height: 16px;
+  color: var(--trae-text-default);
+  white-space: nowrap;
+}
+
+.trae-edit-toolbar-button-active {
+  background: var(--bg-bg-brand-disabled, rgba(75, 63, 227, 0.22)) !important;
+  color: var(--icon-icon-brand, #4b3fe3) !important;
+  font-weight: bold !important;
+}
+
+.trae-edit-toolbar-button-active:hover {
+  background: var(--bg-bg-brand-popup, rgba(170, 183, 255, 0.36)) !important;
+}
+
+.trae-edit-toolbar button[data-action='alignment-dropdown']:hover,
+.trae-edit-toolbar button[data-action='text-align-dropdown']:hover,
+.trae-edit-toolbar button[data-action='font-decrease']:hover,
+.trae-edit-toolbar button[data-action='font-increase']:hover,
+.trae-edit-toolbar button[data-action^='align-']:hover {
+  border-radius: 8px;
+  background: var(--bg-bg-overlay-l1, rgba(115, 115, 115, 0.08)) !important;
+}
+
+.trae-edit-toolbar button[data-action='alignment-dropdown']:active,
+.trae-edit-toolbar button[data-action='text-align-dropdown']:active,
+.trae-edit-toolbar button[data-action='font-decrease']:active,
+.trae-edit-toolbar button[data-action='font-increase']:active,
+.trae-edit-toolbar button[data-action^='align-']:active {
+  border-radius: 8px;
+  background: var(--bg-bg-overlay-l2, rgba(115, 115, 115, 0.12)) !important;
+}
+
+.trae-comment-input {
+  background: transparent;
+  color: var(--trae-text-default);
+  caret-color: var(--trae-text-default);
+}
+
+.trae-comment-input::placeholder {
+  color: var(--trae-text-tertiary);
+}
+
+.trae-point-edit-bar,
+.trae-point-comment-input-bar,
+.trae-comment-only-panel {
+  transform-origin: top center;
+  will-change: opacity, transform;
+}
+
+.trae-edit-bar-enter {
+  animation: trae-edit-bar-enter var(--transition-normal, 0.18s cubic-bezier(0.2, 0, 0, 1)) both;
+}
+
+.trae-edit-bar-leave {
+  pointer-events: none;
+  animation: trae-edit-bar-leave var(--transition-fast, 0.14s ease) both;
+}
+
+.trae-edit-panel-leave {
+  pointer-events: none;
+  animation: trae-edit-panel-leave var(--transition-fast, 0.14s ease) both;
+}
+
+.trae-edit-panel [data-trae-tooltip] {
+  position: relative;
+}
+
+.trae-edit-panel [data-trae-tooltip]::after {
+  content: attr(data-trae-tooltip);
+  position: absolute;
+  left: 50%;
+  bottom: calc(100% + 8px);
+  z-index: var(--trae-layer-edit-tooltip);
+  padding: 6px 10px;
+  border-radius: 6px;
+  background: var(--bg-bg-invert, var(--trae-bg-invert));
+  color: var(--text-text-onaccent, var(--trae-text-onaccent));
+  box-shadow: var(--trae-floating-shadow);
+  font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'PingFang SC', sans-serif;
+  font-size: 11px;
+  font-weight: 500;
+  line-height: 16px;
+  letter-spacing: 0.039px;
+  white-space: nowrap;
+  pointer-events: none;
+  box-sizing: border-box;
+  opacity: 0;
+  transform: translateX(-50%);
+  visibility: hidden;
+}
+
+.trae-edit-panel [data-trae-tooltip]::before {
+  content: '';
+  position: absolute;
+  left: 50%;
+  bottom: calc(100% + 5px);
+  z-index: var(--trae-layer-edit-tooltip);
+  width: 8px;
+  height: 4px;
+  background: var(--bg-bg-invert, var(--trae-bg-invert));
+  clip-path: polygon(0 0, 100% 0, 50% 100%);
+  transform: translateX(-50%);
+  pointer-events: none;
+  opacity: 0;
+  visibility: hidden;
+}
+
+.trae-edit-panel [data-trae-tooltip]:hover::after,
+.trae-edit-panel [data-trae-tooltip]:focus-visible::after,
+.trae-edit-panel [data-trae-tooltip]:hover::before,
+.trae-edit-panel [data-trae-tooltip]:focus-visible::before {
+  opacity: 1;
+  visibility: visible;
+}
+
+.trae-comment-btn {
+  justify-content: center;
+  cursor: pointer;
+  transition: background-color 0.15s ease;
+}
+
+.trae-comment-btn:disabled {
+  cursor: not-allowed;
+}
+
+.trae-comment-btn:focus-visible {
+  outline: 2px solid var(--trae-status-primary);
+  outline-offset: 1px;
+}
+
+.trae-comment-btn-primary {
+  background: var(--trae-bg-invert);
+  color: var(--trae-text-onaccent);
+}
+
+.trae-comment-btn-primary:hover:not(:disabled) {
+  background: var(--trae-bg-invert-hover);
+}
+
+.trae-comment-btn-primary:active:not(:disabled) {
+  background: var(--trae-bg-invert-active);
+}
+
+.trae-comment-btn-primary:disabled {
+  background: var(--trae-bg-invert-disabled);
+  color: var(--trae-text-disabled);
+}
+
+.trae-comment-btn-secondary {
+  background: var(--trae-bg-overlay-l2);
+  color: var(--trae-text-default);
+}
+
+.trae-comment-btn-secondary:hover:not(:disabled) {
+  background: var(--trae-bg-overlay-l3);
+}
+
+.trae-comment-btn-secondary:active:not(:disabled) {
+  background: var(--trae-bg-overlay-l4);
+}
+
+.trae-comment-btn-secondary:disabled {
+  background: var(--trae-bg-overlay-l2);
+  color: var(--trae-text-disabled);
+}
+
+.trae-comment-btn-text {
+  background: transparent;
+  color: var(--trae-text-default);
+}
+
+.trae-comment-btn-text:hover:not(:disabled) {
+  border-radius: 8px;
+  background: var(--bg-bg-overlay-l1, var(--trae-bg-overlay-l1));
+  color: var(--trae-text-default-hover);
+}
+
+.trae-comment-btn-text:active:not(:disabled) {
+  border-radius: 8px;
+  background: var(--trae-bg-overlay-l2);
+  color: var(--trae-text-default-active);
+}
+
+.trae-comment-btn-text:disabled {
+  background: transparent;
+  color: var(--trae-text-disabled);
+}
+
+.trae-marking-btn {
+  justify-content: center;
+}
+
+.trae-marking-btn:hover:not(:disabled) {
+  background: var(--trae-bg-overlay-l1) !important;
+}
+
+.trae-marking-btn-active {
+  background: var(--bg-bg-brand-disabled, rgba(75, 63, 227, 0.22)) !important;
+  color: var(--icon-icon-brand, var(--trae-icon-brand)) !important;
+}
+
+.trae-marking-btn-active:hover {
+  background: var(--bg-bg-brand-popup, rgba(170, 183, 255, 0.36)) !important;
+  color: var(--icon-icon-brand, var(--trae-icon-brand)) !important;
+}
+
+.trae-marking-btn:active:not(:disabled) {
+  background: var(--trae-bg-overlay-l2) !important;
+}
+
+.trae-marking-btn:disabled {
+  color: var(--trae-text-disabled) !important;
+  cursor: not-allowed !important;
+}
+
+.trae-action-button-shortcut {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  color: var(--trae-icon-secondary);
+  flex-shrink: 0;
+}
+
+.trae-shortcut-container {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+}
+
+.trae-shortcut-key {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  font-size: 11px;
+  font-weight: 500;
+  line-height: 12px;
+  color: var(--trae-icon-secondary);
+}
+
+.trae-add-to-chat-divider {
+  width: 2px;
+  height: 12px;
+  padding: 0 6px;
+  box-sizing: content-box;
+  background-clip: content-box;
+  background-color: var(--trae-border-l2);
+  flex-shrink: 0;
+}
+
+.trae-editor-view {
+  display: flex;
+  flex-direction: column;
+  width: 320px;
+  padding: 8px;
+  background: transparent;
+}
+
+.trae-editor-text-container {
+  display: flex;
+  align-items: center;
+  padding: 8px;
+  background: var(--trae-bg-overlay-l1);
+  border: 1px solid var(--trae-border-l3);
+  border-radius: 4px;
+  gap: 8px;
+}
+
+.trae-editor-textarea {
+  flex: 1;
+  padding: 0 2px;
+  border: none;
+  background: transparent;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 20px;
+  color: var(--trae-text-default);
+  resize: none;
+  outline: none;
+  overflow-y: auto;
+  max-height: 140px;
+}
+
+.trae-editor-textarea::placeholder {
+  color: var(--trae-text-tertiary);
+}
+
+.trae-editor-action-bar {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 4px;
+  max-height: 0;
+  opacity: 0;
+  overflow: hidden;
+  transition:
+    max-height 0.2s ease-out,
+    opacity 0.2s ease-out,
+    margin-top 0.2s ease-out;
+}
+
+.trae-editor-action-bar-visible {
+  max-height: 32px;
+  opacity: 1;
+  margin-top: 8px;
+}
+
+.trae-editor-cancel-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 24px;
+  padding: 0 4px;
+  background: var(--trae-bg-overlay-l2);
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.15s ease;
+}
+
+.trae-editor-cancel-button:hover {
+  background: var(--trae-bg-overlay-l3);
+}
+
+.trae-editor-cancel-button:active {
+  background: var(--trae-bg-overlay-l3);
+}
+
+.trae-editor-cancel-button:focus-visible {
+  outline: 2px solid var(--trae-status-primary);
+  outline-offset: 1px;
+}
+
+.trae-editor-cancel-text {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  font-size: 11px;
+  font-weight: 500;
+  line-height: 16px;
+  color: var(--trae-text-default);
+  white-space: nowrap;
+  padding: 0 4px;
+}
+
+.trae-editor-submit-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 24px;
+  padding: 0 8px;
+  background: var(--trae-bg-invert);
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.15s ease;
+}
+
+.trae-editor-submit-button:hover {
+  background: var(--trae-bg-invert-hover);
+}
+
+.trae-editor-submit-button:active {
+  background: var(--trae-bg-invert-active);
+}
+
+.trae-editor-submit-button:focus-visible {
+  outline: 2px solid var(--trae-status-primary);
+  outline-offset: 1px;
+}
+
+.trae-editor-submit-text {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  font-size: 11px;
+  font-weight: 500;
+  line-height: 16px;
+  color: var(--trae-text-onaccent);
+  white-space: nowrap;
+  padding: 0 4px;
+}
+
+.trae-editor-submit-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 12px;
+  height: 12px;
+  color: var(--trae-icon-onaccent);
+  flex-shrink: 0;
+}
+
+.trae-success-view {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 0 12px;
+  height: 32px;
+  white-space: nowrap;
+}
+
+.trae-success-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 16px;
+  height: 16px;
+  color: var(--trae-status-success);
+  flex-shrink: 0;
+}
+
+.trae-success-text {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 18px;
+  color: var(--trae-text-default);
+  user-select: none;
+}
+</style></head>
+<body>
+
+<!-- ============ HERO ============ -->
+<header class="hero">
+  <img class="hero-img" src="assets/hero_1024x576.jpg" alt="游子行迹封面插图">
+  <div class="hero-inner wrap">
+    <div class="hero-kicker">微信公众号 · 重塑方案 / v1.0</div>
+    <h1>把一个沉睡的号，<br>盘成一部<span class="em">有迹可循</span>的成长史</h1>
+    <p class="hero-sub">从《游子吟之孝》到《游子行迹》——不实名、不炫技，只把每一次失败与迭代，公开写成可被翻阅的版本。</p>
+    <div class="hero-meta">
+      <span>原名 <b>游子吟之孝</b></span>
+      <span>建议新名 <b>游子行迹</b></span>
+      <span>定位 <b>开源式个人成长档案</b></span>
+    </div>
+  </div>
+</header>
+
+<!-- ============ 01 缘起 ============ -->
+<section>
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="sec-num">01 — 缘起</span>
+      <h2>从一首<span class="em">游子吟</span>说起</h2>
+      <p class="sec-lead">这个号诞生于大学时期的计算机大赛。作品做完，号也跟着睡了。</p>
+    </div>
+    <p>《游子吟》写的是一个远行的人，和留在身后的牵挂。当年我用它做项目名，是借了这份"远行"的意象；如今我想把它盘活，本质上仍是同一件事——<mark class="key">我依旧在远行，只是这次想把路上的脚印，一行一行留下来。</mark></p>
+    <p>问题在于：过去这个号是"项目制"的，作品一交付，它就失去了继续生长的理由。它记录的是"结果"，而不是"过程"；是"完成了什么"，而不是"怎么完成的、失败了几次、第几版才跑通"。这样的号注定是死的，因为它的命脉拴在一个已经结束的比赛上。</p>
+    <p>我想换一种活法：让它不再服务于某一个项目，而服务于<mark class="key">我这个人持续的生长</mark>。我愿意把 VPN 下载失败的次数、AI 视频迭代到第四版才成的细节、越南签证从 1.0 试到 8.0 的全过程都写出来——不是为了表演，而是为了让自己"有理有据、有节有点、有成长痕迹"，也让读到的人看清：事情从不是一蹴而就的。</p>
+    <div class="callout">
+      <span class="label">转型的本质</span>
+      <p>从"展示成果的橱窗" → 变成"保存过程的开源仓库"。橱窗会过期，仓库会增值。</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 02 定位 ============ -->
+<section>
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="sec-num">02 — 核心定位</span>
+      <h2>一句话，说清<span class="em">这个号是什么</span></h2>
+      <p class="sec-lead">定位不必宏大，但必须能用来筛内容：合则发，不合则不发。</p>
+    </div>
+    <div class="pos-band">
+      <div class="tag">ONE-LINE POSITIONING</div>
+      <p class="stmt">一个<span class="em">不实名</span>的开源式个人成长档案——<br>用<b>版本化的方式</b>，公开记录我从失败到跑通的<b>完整过程</b>，<br>让人生有迹可循，让他人可循迹复现。</p>
+    </div>
+    <p>拆开来看，这一定位包含四个不可妥协的关键词，它们也是日后每篇文章的"准入标准"：</p>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th>关键词</th><th>含义</th><th>对应的反面（要避免的）</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><b>开源式</b></td><td>过程公开、可复现、欢迎探讨，像代码仓库而非朋友圈</td><td>封闭自嗨、只晒结果</td></tr>
+          <tr><td><b>版本化</b></td><td>每件事都有 1.0、2.0……N.0，承认迭代是常态</td><td>假装一次成功、掩盖试错</td></tr>
+          <tr><td><b>过程完整</b></td><td>失败次数、踩坑细节、修正路径都要写清楚</td><td>只写"我成功了"的结论</td></tr>
+          <tr><td><b>不实名</b></td><td>以笔名/网名分享，重内容轻身份，互联网开源精神</td><td>过度经营人设、晒脸晒圈</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>这四个词也回答了我的一个犹豫——"定位没有特别明晰"。其实它已经明晰了：<mark class="key">我不是在做自媒体人设，我是在给自己搭一个公开的成长仓库。</mark> 区别在于，仓库的主人不在乎"看起来怎样"，只在乎"记录得是否真实可查"。</p>
+  </div>
+</section>
+
+<!-- ============ 03 名字 ============ -->
+<section>
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="sec-num">03 — 名字设想</span>
+      <h2>四个方向，<span class="em">一种血脉</span></h2>
+      <p class="sec-lead">好名字不是越新越好，而是能让老读者认得出、让新读者记得住。</p>
+    </div>
+    <p>我在原名里有情感投入，完全推倒重来未免可惜。下面四个方向，从"最守成"到"最求真"排列，<mark class="key">我推荐第二个《游子行迹》</mark>——它既接住了"游子"的情感血脉，又用"行迹"二字直接扣住了我最在意的"成长痕迹"，并且天然兼容我未来要写的旅行内容。</p>
+
+    <div class="name-grid">
+      <div class="name-card">
+        <div class="school">守成派 / A</div>
+        <h3>游子吟之孝</h3>
+        <div class="cn-sub">保留原名，重新诠释</div>
+        <p>不动一个字，只改"孝"的读法：从"孝道"转为"对父母赋予的生命负责、对时光有所交代"。优点是零迁移成本、保留全部历史读者；缺点是名字偏长，新读者第一眼看不出是成长号。</p>
+      </div>
+      <div class="name-card recommend">
+        <span class="badge">选 中</span>
+        <div class="school">演进派 / B</div>
+        <h3>游子行迹</h3>
+        <div class="cn-sub">Wanderer's Traces</div>
+        <p>保留"游子"血脉，"行迹"=足迹＋痕迹，一句话扣住"成长痕迹"。它同时容纳旅行足迹与人生迭代，名字短、意象暖、可注册。最贴合"开源式成长档案"的定位。</p>
+      </div>
+      <div class="name-card">
+        <div class="school">方法派 / C</div>
+        <h3>第 N 版</h3>
+        <div class="cn-sub">Version N</div>
+        <p>主打"版本化人生"，每篇文章都是一个版本号（v3.0、v8.0…）。概念锋利、记忆点强，但偏冷、情感弱，且与"游子"原有意象断裂，更适合理性技术读者。</p>
+      </div>
+      <div class="name-card">
+        <div class="school">求真派 / D</div>
+        <h3>求真手记</h3>
+        <div class="cn-sub">Notes on Truth-Seeking</div>
+        <p>主打"如何确认一件事是真的"，呼应我"怎么保证事情真实性"的执念。气质清冷、严肃，适合深度长文，但趣味性弱，可能把轻松的旅行、生活内容拒之门外。</p>
+      </div>
+    </div>
+
+    <div class="callout">
+      <span class="label">为什么是《游子行迹》</span>
+      <p>"游子"留住来路与情感，"行迹"指明去向与方法——一个名字，同时回答了"我从哪来"和"我要怎么走"。</p>
+    </div>
+
+    <p>如果想要一句配套的<mark class="key"> slogan（一句话简介）</mark>，建议从下面三句里挑：</p>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>候选 Slogan</th><th>气质</th></tr></thead>
+        <tbody>
+          <tr><td><b>每一次迭代，都留下行迹。</b></td><td>最扣"版本化＋痕迹"，理性中带暖意</td></tr>
+          <tr><td>把失败写清楚，让成长有迹可循。</td><td>最直白，点明"失败可见"的主张</td></tr>
+          <tr><td>游子不停，行迹不止。</td><td>最文学，呼应原《游子吟》的远行意象</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 04 栏目 ============ -->
+<section>
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="sec-num">04 — 栏目架构</span>
+      <h2>五个栏目，<span class="em">一条暗线</span></h2>
+      <p class="sec-lead">栏目按"内容类型"分，但都共用一条暗线：失败可见、过程可复现。</p>
+    </div>
+    <p>把我提到的所有内容素材归类，自然落在五个栏目里。每个栏目都有清晰的"准入问题"——动笔前先问自己一句，答得上才发。</p>
+
+    <div class="col-list">
+      <div class="col-item">
+        <div class="idx">i</div>
+        <div class="body">
+          <h3>迭代志</h3>
+          <span class="en">ITERATION CHRONICLE</span>
+          <p>一个项目从失败到跑通的完整版本演进。准入问题：「我写清楚了第几版才成功、前面几版各自卡在哪吗？」素材：VPN 下载、AI 视频四次迭代等。</p>
+        </div>
+        <div class="freq"><b>2篇/月</b>核心栏目</div>
+      </div>
+
+      <div class="col-item">
+        <div class="idx">ii</div>
+        <div class="body">
+          <h3>过关记</h3>
+          <span class="en">CROSSING GATES</span>
+          <p>签证、办事、各类"流程攻略"的逐版本通关实录。准入问题：「别人照着我的第 8 版能办成吗？」素材：越南签证 1.0→8.0。</p>
+        </div>
+        <div class="freq"><b>1篇/月</b>实用向</div>
+      </div>
+
+      <div class="col-item">
+        <div class="idx">iii</div>
+        <div class="body">
+          <h3>行迹与城邦</h3>
+          <span class="en">FOOTPRINTS &amp; CITIES</span>
+          <p>城市旅游研究报告 + 足迹细节，不是打卡照，而是"我如何研究一座城"。准入问题：「这是研究报告，还是朋友圈？」</p>
+        </div>
+        <div class="freq"><b>1-2篇/月</b>见世界</div>
+      </div>
+
+      <div class="col-item">
+        <div class="idx">iv</div>
+        <div class="body">
+          <h3>求真手记</h3>
+          <span class="en">TRUTH-SEEKING NOTES</span>
+          <p>方法论专栏：怎么思考一个问题、怎么做数据分析、怎么确认一件事是真的。准入问题：「这套方法别人能拿去用吗？」</p>
+        </div>
+        <div class="freq"><b>1篇/月</b>深度向</div>
+      </div>
+
+      <div class="col-item">
+        <div class="idx">v</div>
+        <div class="body">
+          <h3>成长原档</h3>
+          <span class="en">GROWTH RAW FILES</span>
+          <p>感悟、学习经验、生活随笔、成长轨迹——所有"不那么硬"但真诚的内容归此。准入问题：「这是真心话，还是表演？」</p>
+        </div>
+        <div class="freq"><b>1篇/月</b>温度向</div>
+      </div>
+    </div>
+
+    <div class="series-band">
+      <div class="stamp">失败<br>档案馆<small>FAILURE ARCHIVE</small></div>
+      <p>这是一条<b>贯穿所有栏目的暗线专栏</b>，不是第六个栏目。任何一篇文章里"失败的版本、踩过的坑、被否定的方案"，都额外打上「#失败档案馆」标签归档于此。它让我的主张可视化：<b>失败不是要删掉的污点，而是要编目的资产。</b></p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 05 调性 ============ -->
+<section>
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="sec-num">05 — 内容调性</span>
+      <h2>五条法则，<span class="em">管住每一支笔</span></h2>
+      <p class="sec-lead">栏目解决"写什么"，调性解决"怎么写"。这五条是底线。</p>
+    </div>
+    <div class="princ-grid">
+      <div class="princ">
+        <div class="rule">真实 <span class="gt">&gt;</span> 完美</div>
+        <p>宁可暴露笨拙的过程，不包装光鲜的结论。读者要的是"原来你也卡过这里"，不是"你好厉害"。</p>
+      </div>
+      <div class="princ">
+        <div class="rule">过程 <span class="gt">&gt;</span> 结论</div>
+        <p>结论一句话能说完，过程才是价值所在。把"我怎么走到这一步"写厚，把"我成功了"写薄。</p>
+      </div>
+      <div class="princ">
+        <div class="rule">可复现 <span class="gt">&gt;</span> 可观赏</div>
+        <p>目标是让读者照着我的记录能重走一遍，而不是赞叹一番就划走。这是"开源仓库"与"朋友圈"的根本区别。</p>
+      </div>
+      <div class="princ">
+        <div class="rule">失败可见</div>
+        <p>每次失败都要写清：第几版、卡在哪、当时怎么想、后来怎么改。失败可见，成功才可信。</p>
+      </div>
+      <div class="princ" style="grid-column: 1 / -1;">
+        <div class="rule">版本化思维</div>
+        <p>万事皆版本。一篇文章本身也可以是 v1.0，日后有新认知就发 v2.0，并注明"本文较 v1.0 修正了什么"。让"迭代"成为我和读者共同的默认语言——事情不是一蹴而就的，而是不停迭代、不停解决问题、不停优化。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 06 成长闭环 ============ -->
+<section>
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="sec-num">06 — 运转机制</span>
+      <h2>一个让号<span class="em">自己活下去</span>的闭环</h2>
+      <p class="sec-lead">死号的病根是"没有动力持续写"。这个闭环把写作变成成长本身的副产品。</p>
+    </div>
+    <p>很多号死于"专门抽时间写"——一旦忙起来就断更，断了就更不想写。这个闭环的设计逻辑是：写作不再是额外的负担，而是<mark class="key">我已经在做的事（经历、复盘）的自然出口</mark>。我本来就要搞清 VPN 怎么下、签证怎么办，把这些过程顺手版本化记录下来，号就活了。</p>
+    <figure class="diagram">
+      <pre class="mermaid" data-processed="true"><svg id="mermaid-1786112030239" width="100%" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" class="flowchart" style="max-width: 1258.6875px;" viewBox="0 0 1258.6875 131" role="graphics-document document" aria-roledescription="flowchart-v2"><style>#mermaid-1786112030239{font-family:"trebuchet ms",verdana,arial,sans-serif;font-size:16px;fill:#000000;}#mermaid-1786112030239 .error-icon{fill:#552222;}#mermaid-1786112030239 .error-text{fill:#552222;stroke:#552222;}#mermaid-1786112030239 .edge-thickness-normal{stroke-width:1px;}#mermaid-1786112030239 .edge-thickness-thick{stroke-width:3.5px;}#mermaid-1786112030239 .edge-pattern-solid{stroke-dasharray:0;}#mermaid-1786112030239 .edge-thickness-invisible{stroke-width:0;fill:none;}#mermaid-1786112030239 .edge-pattern-dashed{stroke-dasharray:3;}#mermaid-1786112030239 .edge-pattern-dotted{stroke-dasharray:2;}#mermaid-1786112030239 .marker{fill:#666;stroke:#666;}#mermaid-1786112030239 .marker.cross{stroke:#666;}#mermaid-1786112030239 svg{font-family:"trebuchet ms",verdana,arial,sans-serif;font-size:16px;}#mermaid-1786112030239 p{margin:0;}#mermaid-1786112030239 .label{font-family:"trebuchet ms",verdana,arial,sans-serif;color:#000000;}#mermaid-1786112030239 .cluster-label text{fill:#333;}#mermaid-1786112030239 .cluster-label span{color:#333;}#mermaid-1786112030239 .cluster-label span p{background-color:transparent;}#mermaid-1786112030239 .label text,#mermaid-1786112030239 span{fill:#000000;color:#000000;}#mermaid-1786112030239 .node rect,#mermaid-1786112030239 .node circle,#mermaid-1786112030239 .node ellipse,#mermaid-1786112030239 .node polygon,#mermaid-1786112030239 .node path{fill:#eee;stroke:#999;stroke-width:1px;}#mermaid-1786112030239 .rough-node .label text,#mermaid-1786112030239 .node .label text,#mermaid-1786112030239 .image-shape .label,#mermaid-1786112030239 .icon-shape .label{text-anchor:middle;}#mermaid-1786112030239 .node .katex path{fill:#000;stroke:#000;stroke-width:1px;}#mermaid-1786112030239 .rough-node .label,#mermaid-1786112030239 .node .label,#mermaid-1786112030239 .image-shape .label,#mermaid-1786112030239 .icon-shape .label{text-align:center;}#mermaid-1786112030239 .node.clickable{cursor:pointer;}#mermaid-1786112030239 .root .anchor path{fill:#666!important;stroke-width:0;stroke:#666;}#mermaid-1786112030239 .arrowheadPath{fill:#333333;}#mermaid-1786112030239 .edgePath .path{stroke:#666;stroke-width:2.0px;}#mermaid-1786112030239 .flowchart-link{stroke:#666;fill:none;}#mermaid-1786112030239 .edgeLabel{background-color:white;text-align:center;}#mermaid-1786112030239 .edgeLabel p{background-color:white;}#mermaid-1786112030239 .edgeLabel rect{opacity:0.5;background-color:white;fill:white;}#mermaid-1786112030239 .labelBkg{background-color:rgba(255, 255, 255, 0.5);}#mermaid-1786112030239 .cluster rect{fill:hsl(0, 0%, 98.9215686275%);stroke:#707070;stroke-width:1px;}#mermaid-1786112030239 .cluster text{fill:#333;}#mermaid-1786112030239 .cluster span{color:#333;}#mermaid-1786112030239 div.mermaidTooltip{position:absolute;text-align:center;max-width:200px;padding:2px;font-family:"trebuchet ms",verdana,arial,sans-serif;font-size:12px;background:hsl(-160, 0%, 93.3333333333%);border:1px solid #707070;border-radius:2px;pointer-events:none;z-index:100;}#mermaid-1786112030239 .flowchartTitleText{text-anchor:middle;font-size:18px;fill:#000000;}#mermaid-1786112030239 rect.text{fill:none;stroke-width:0;}#mermaid-1786112030239 .icon-shape,#mermaid-1786112030239 .image-shape{background-color:white;text-align:center;}#mermaid-1786112030239 .icon-shape p,#mermaid-1786112030239 .image-shape p{background-color:white;padding:2px;}#mermaid-1786112030239 .icon-shape rect,#mermaid-1786112030239 .image-shape rect{opacity:0.5;background-color:white;fill:white;}#mermaid-1786112030239 :root{--mermaid-font-family:"trebuchet ms",verdana,arial,sans-serif;}</style><g><marker id="mermaid-1786112030239_flowchart-v2-pointEnd" class="marker flowchart-v2" viewBox="0 0 10 10" refX="5" refY="5" markerUnits="userSpaceOnUse" markerWidth="8" markerHeight="8" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" class="arrowMarkerPath" style="stroke-width: 1; stroke-dasharray: 1, 0;"></path></marker><marker id="mermaid-1786112030239_flowchart-v2-pointStart" class="marker flowchart-v2" viewBox="0 0 10 10" refX="4.5" refY="5" markerUnits="userSpaceOnUse" markerWidth="8" markerHeight="8" orient="auto"><path d="M 0 5 L 10 10 L 10 0 z" class="arrowMarkerPath" style="stroke-width: 1; stroke-dasharray: 1, 0;"></path></marker><marker id="mermaid-1786112030239_flowchart-v2-circleEnd" class="marker flowchart-v2" viewBox="0 0 10 10" refX="11" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><circle cx="5" cy="5" r="5" class="arrowMarkerPath" style="stroke-width: 1; stroke-dasharray: 1, 0;"></circle></marker><marker id="mermaid-1786112030239_flowchart-v2-circleStart" class="marker flowchart-v2" viewBox="0 0 10 10" refX="-1" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><circle cx="5" cy="5" r="5" class="arrowMarkerPath" style="stroke-width: 1; stroke-dasharray: 1, 0;"></circle></marker><marker id="mermaid-1786112030239_flowchart-v2-crossEnd" class="marker cross flowchart-v2" viewBox="0 0 11 11" refX="12" refY="5.2" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M 1,1 l 9,9 M 10,1 l -9,9" class="arrowMarkerPath" style="stroke-width: 2; stroke-dasharray: 1, 0;"></path></marker><marker id="mermaid-1786112030239_flowchart-v2-crossStart" class="marker cross flowchart-v2" viewBox="0 0 11 11" refX="-1" refY="5.2" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M 1,1 l 9,9 M 10,1 l -9,9" class="arrowMarkerPath" style="stroke-width: 2; stroke-dasharray: 1, 0;"></path></marker><g class="root"><g class="clusters"></g><g class="edgePaths"><path d="M180.781,55.304L184.948,53.92C189.115,52.536,197.448,49.768,205.115,48.384C212.781,47,219.781,47,223.281,47L226.781,47" id="L_A_B_0" class=" edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" style="" marker-end="url(#mermaid-1786112030239_flowchart-v2-pointEnd)"></path><path d="M407.602,47L411.768,47C415.935,47,424.268,47,431.935,47C439.602,47,446.602,47,450.102,47L453.602,47" id="L_B_C_1" class=" edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" style="" marker-end="url(#mermaid-1786112030239_flowchart-v2-pointEnd)"></path><path d="M619.477,47L623.643,47C627.81,47,636.143,47,643.81,47C651.477,47,658.477,47,661.977,47L665.477,47" id="L_C_D_2" class=" edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" style="" marker-end="url(#mermaid-1786112030239_flowchart-v2-pointEnd)"></path><path d="M814.297,47L818.464,47C822.63,47,830.964,47,838.63,47C846.297,47,853.297,47,856.797,47L860.297,47" id="L_D_E_3" class=" edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" style="" marker-end="url(#mermaid-1786112030239_flowchart-v2-pointEnd)"></path><path d="M1028.688,47L1032.854,47C1037.021,47,1045.354,47,1053.055,48.178C1060.756,49.356,1067.824,51.712,1071.359,52.89L1074.893,54.068" id="L_E_F_4" class=" edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" style="" marker-end="url(#mermaid-1786112030239_flowchart-v2-pointEnd)"></path><path d="M1078.688,112.667L1074.521,114.056C1070.354,115.444,1062.021,118.222,1039.988,119.611C1017.956,121,982.224,121,946.492,121C910.76,121,875.029,121,840.928,121C806.827,121,774.357,121,741.887,121C709.417,121,676.947,121,643.055,121C609.164,121,573.852,121,538.539,121C503.227,121,467.914,121,431.356,121C394.798,121,356.995,121,319.191,121C281.388,121,243.585,121,221.149,119.826C198.713,118.652,191.645,116.305,188.111,115.131L184.577,113.957" id="L_F_A_5" class=" edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" style="" marker-end="url(#mermaid-1786112030239_flowchart-v2-pointEnd)"></path></g><g class="edgeLabels"><g class="edgeLabel"><g class="label" transform="translate(0, 0)"><foreignObject width="0" height="0"><div xmlns="http://www.w3.org/1999/xhtml" class="labelBkg" style="display: table-cell; white-space: nowrap; line-height: 1.5; max-width: 200px; text-align: center;"><span class="edgeLabel "></span></div></foreignObject></g></g><g class="edgeLabel"><g class="label" transform="translate(0, 0)"><foreignObject width="0" height="0"><div xmlns="http://www.w3.org/1999/xhtml" class="labelBkg" style="display: table-cell; white-space: nowrap; line-height: 1.5; max-width: 200px; text-align: center;"><span class="edgeLabel "></span></div></foreignObject></g></g><g class="edgeLabel"><g class="label" transform="translate(0, 0)"><foreignObject width="0" height="0"><div xmlns="http://www.w3.org/1999/xhtml" class="labelBkg" style="display: table-cell; white-space: nowrap; line-height: 1.5; max-width: 200px; text-align: center;"><span class="edgeLabel "></span></div></foreignObject></g></g><g class="edgeLabel"><g class="label" transform="translate(0, 0)"><foreignObject width="0" height="0"><div xmlns="http://www.w3.org/1999/xhtml" class="labelBkg" style="display: table-cell; white-space: nowrap; line-height: 1.5; max-width: 200px; text-align: center;"><span class="edgeLabel "></span></div></foreignObject></g></g><g class="edgeLabel"><g class="label" transform="translate(0, 0)"><foreignObject width="0" height="0"><div xmlns="http://www.w3.org/1999/xhtml" class="labelBkg" style="display: table-cell; white-space: nowrap; line-height: 1.5; max-width: 200px; text-align: center;"><span class="edgeLabel "></span></div></foreignObject></g></g><g class="edgeLabel"><g class="label" transform="translate(0, 0)"><foreignObject width="0" height="0"><div xmlns="http://www.w3.org/1999/xhtml" class="labelBkg" style="display: table-cell; white-space: nowrap; line-height: 1.5; max-width: 200px; text-align: center;"><span class="edgeLabel "></span></div></foreignObject></g></g></g><g class="nodes"><g class="node default  " id="flowchart-A-0" transform="translate(94.390625, 84)"><rect class="basic label-container" style="" x="-86.390625" y="-39" width="172.78125" height="78"></rect><g class="label" style="" transform="translate(-56.390625, -24)"><rect></rect><foreignObject width="112.78125" height="48"><div xmlns="http://www.w3.org/1999/xhtml" style="display: table-cell; white-space: nowrap; line-height: 1.5; max-width: 200px; text-align: center;"><span class="nodeLabel "><p>① 经历<br>做事/出行/学习</p></span></div></foreignObject></g></g><g class="node default  " id="flowchart-B-1" transform="translate(319.19140625, 47)"><rect class="basic label-container" style="" x="-88.41015625" y="-39" width="176.8203125" height="78"></rect><g class="label" style="" transform="translate(-58.41015625, -24)"><rect></rect><foreignObject width="116.8203125" height="48"><div xmlns="http://www.w3.org/1999/xhtml" style="display: table-cell; white-space: nowrap; line-height: 1.5; max-width: 200px; text-align: center;"><span class="nodeLabel "><p>② 记录失败细节<br>第几版·卡在哪</p></span></div></foreignObject></g></g><g class="node default  " id="flowchart-C-3" transform="translate(538.5390625, 47)"><rect class="basic label-container" style="" x="-80.9375" y="-39" width="161.875" height="78"></rect><g class="label" style="" transform="translate(-50.9375, -24)"><rect></rect><foreignObject width="101.875" height="48"><div xmlns="http://www.w3.org/1999/xhtml" style="display: table-cell; white-space: nowrap; line-height: 1.5; max-width: 200px; text-align: center;"><span class="nodeLabel "><p>③ 复盘求真<br>怎么改·为何对</p></span></div></foreignObject></g></g><g class="node default  " id="flowchart-D-5" transform="translate(741.88671875, 47)"><rect class="basic label-container" style="" x="-72.41015625" y="-39" width="144.8203125" height="78"></rect><g class="label" style="" transform="translate(-42.41015625, -24)"><rect></rect><foreignObject width="84.8203125" height="48"><div xmlns="http://www.w3.org/1999/xhtml" style="display: table-cell; white-space: nowrap; line-height: 1.5; max-width: 200px; text-align: center;"><span class="nodeLabel "><p>④ 公开迭代<br>发布 vN.0</p></span></div></foreignObject></g></g><g class="node default  " id="flowchart-E-7" transform="translate(946.4921875, 47)"><rect class="basic label-container" style="" x="-82.1953125" y="-39" width="164.390625" height="78"></rect><g class="label" style="" transform="translate(-52.1953125, -24)"><rect></rect><foreignObject width="104.390625" height="48"><div xmlns="http://www.w3.org/1999/xhtml" style="display: table-cell; white-space: nowrap; line-height: 1.5; max-width: 200px; text-align: center;"><span class="nodeLabel "><p>⑤ 获得探讨<br>读者反馈/修正</p></span></div></foreignObject></g></g><g class="node default  " id="flowchart-F-9" transform="translate(1164.6875, 84)"><rect class="basic label-container" style="" x="-86" y="-39" width="172" height="78"></rect><g class="label" style="" transform="translate(-56, -24)"><rect></rect><foreignObject width="112" height="48"><div xmlns="http://www.w3.org/1999/xhtml" style="display: table-cell; white-space: nowrap; line-height: 1.5; max-width: 200px; text-align: center;"><span class="nodeLabel "><p>⑥ 新经历<br>带着修正再出发</p></span></div></foreignObject></g></g></g></g></g></svg></pre>
+      <figcaption>图 1：成长闭环——写作是复盘的副产品，复盘是成长的引擎</figcaption>
+    </figure>
+    <p>关键在于<mark class="key">②③④ 三步都"顺手"完成</mark>：经历时随手留痕（截图、版本号、错误日志），复盘时直接在留痕上写，发布时几乎不需要额外"创作"。这样号的更新频率就绑在我的生活节奏上，而不是绑在我的意志力上。</p>
+  </div>
+</section>
+
+<!-- ============ 07 版本迭代实录 ============ -->
+<section>
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="sec-num">07 — 主题示范</span>
+      <h2>把我的真实案例，<span class="em">画成一张图</span></h2>
+      <p class="sec-lead">这张图本身就是"迭代志"栏目的封面范式。</p>
+    </div>
+    <p>我的三个案例，恰好是"版本化思维"最好的注脚。下图把每个案例拆成"失败迭代＋成功版本"两段——灰色是走过的弯路，赤色是最终跑通的那一版。<mark class="key">弯路不是浪费，是这张图能成立的前提。</mark></p>
+    <figure class="chart-figure">
+      <figcaption>从失败到跑通·版本迭代实录</figcaption>
+      <div class="cap-sub">基于我的真实案例；VPN 一项的具体失败次数待补充，图中为示意值</div>
+      <div class="chart-box">
+        <div id="chart-iteration" style="width:100%;min-height:320px" _echarts_instance_="ec_1786123302955"><div style="position: relative; overflow: hidden; width: 632px; height: 320px;"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" baseProfile="full" width="632" height="320" style="position: absolute; left: 0px; top: 0px; user-select: none;"><rect width="632" height="320" x="0" y="0" fill="none"></rect><g><path d="M110.5 40L110.5 290" fill="transparent" stroke="#E4D9C4" stroke-dasharray="4,2"></path><path d="M210.5 40L210.5 290" fill="transparent" stroke="#E4D9C4" stroke-dasharray="4,2"></path><path d="M311.5 40L311.5 290" fill="transparent" stroke="#E4D9C4" stroke-dasharray="4,2"></path><path d="M411.5 40L411.5 290" fill="transparent" stroke="#E4D9C4" stroke-dasharray="4,2"></path><path d="M512.5 40L512.5 290" fill="transparent" stroke="#E4D9C4" stroke-dasharray="4,2"></path><path d="M562.5 40L562.5 290" fill="transparent" stroke="#E4D9C4" stroke-dasharray="4,2"></path><path d="M110.5 290L110.5 40" fill="transparent" stroke="#E4D9C4" stroke-linecap="round"></path><text dominant-baseline="central" text-anchor="end" transform="translate(102 248.3333)" fill="#2A2620" style="font-size: 13px; font-family: WorkSans, &quot;Noto Sans CJK SC&quot;, &quot;WenQuanYi Micro Hei&quot;, &quot;PingFang SC&quot;, &quot;Microsoft YaHei&quot;, sans-serif; font-weight: 600;">越南签证申请</text><text dominant-baseline="central" text-anchor="end" xml:space="preserve" transform="translate(102 165)" fill="#2A2620" style="font-size: 13px; font-family: WorkSans, &quot;Noto Sans CJK SC&quot;, &quot;WenQuanYi Micro Hei&quot;, &quot;PingFang SC&quot;, &quot;Microsoft YaHei&quot;, sans-serif; font-weight: 600;">AI 视频生成</text><text dominant-baseline="central" text-anchor="end" xml:space="preserve" transform="translate(102 81.6667)" fill="#2A2620" style="font-size: 13px; font-family: WorkSans, &quot;Noto Sans CJK SC&quot;, &quot;WenQuanYi Micro Hei&quot;, &quot;PingFang SC&quot;, &quot;Microsoft YaHei&quot;, sans-serif; font-weight: 600;">VPN 下载</text><text dominant-baseline="central" text-anchor="middle" xml:space="preserve" y="5.5" transform="translate(110 298)" fill="#6F6557" style="font-size: 11px; font-family: WorkSans, &quot;Noto Sans CJK SC&quot;, &quot;WenQuanYi Micro Hei&quot;, &quot;PingFang SC&quot;, &quot;Microsoft YaHei&quot;, sans-serif;">0 版</text><text dominant-baseline="central" text-anchor="middle" xml:space="preserve" y="5.5" transform="translate(210.4444 298)" fill="#6F6557" style="font-size: 11px; font-family: WorkSans, &quot;Noto Sans CJK SC&quot;, &quot;WenQuanYi Micro Hei&quot;, &quot;PingFang SC&quot;, &quot;Microsoft YaHei&quot;, sans-serif;">2 版</text><text dominant-baseline="central" text-anchor="middle" xml:space="preserve" y="5.5" transform="translate(310.8889 298)" fill="#6F6557" style="font-size: 11px; font-family: WorkSans, &quot;Noto Sans CJK SC&quot;, &quot;WenQuanYi Micro Hei&quot;, &quot;PingFang SC&quot;, &quot;Microsoft YaHei&quot;, sans-serif;">4 版</text><text dominant-baseline="central" text-anchor="middle" xml:space="preserve" y="5.5" transform="translate(411.3333 298)" fill="#6F6557" style="font-size: 11px; font-family: WorkSans, &quot;Noto Sans CJK SC&quot;, &quot;WenQuanYi Micro Hei&quot;, &quot;PingFang SC&quot;, &quot;Microsoft YaHei&quot;, sans-serif;">6 版</text><text dominant-baseline="central" text-anchor="middle" xml:space="preserve" y="5.5" transform="translate(511.7778 298)" fill="#6F6557" style="font-size: 11px; font-family: WorkSans, &quot;Noto Sans CJK SC&quot;, &quot;WenQuanYi Micro Hei&quot;, &quot;PingFang SC&quot;, &quot;Microsoft YaHei&quot;, sans-serif;">8 版</text><text dominant-baseline="central" text-anchor="middle" xml:space="preserve" y="5.5" transform="translate(562 298)" fill="#6F6557" style="font-size: 11px; font-family: WorkSans, &quot;Noto Sans CJK SC&quot;, &quot;WenQuanYi Micro Hei&quot;, &quot;PingFang SC&quot;, &quot;Microsoft YaHei&quot;, sans-serif;">9 版</text><path d="M114 235.3333L461.5556 235.3333L461.5556 261.3333L114 261.3333A4 4 0 0 1 110 257.3333L110 239.3333A4 4 0 0 1 114 235.3333" fill="#6F6557" fill-opacity="0.5"></path><path d="M114 152L260.6667 152L260.6667 178L114 178A4 4 0 0 1 110 174L110 156A4 4 0 0 1 114 152" fill="#6F6557" fill-opacity="0.5"></path><path d="M114 68.6667L361.1111 68.6667L361.1111 94.6667L114 94.6667A4 4 0 0 1 110 90.6667L110 72.6667A4 4 0 0 1 114 68.6667" fill="#6F6557" fill-opacity="0.5"></path><path d="M461.5556 235.3333L507.7778 235.3333A4 4 0 0 1 511.7778 239.3333L511.7778 257.3333A4 4 0 0 1 507.7778 261.3333L461.5556 261.3333L461.5556 235.3333" fill="#B8503A"></path><path d="M260.6667 152L306.8889 152A4 4 0 0 1 310.8889 156L310.8889 174A4 4 0 0 1 306.8889 178L260.6667 178L260.6667 152" fill="#B8503A"></path><path d="M361.1111 68.6667L407.3333 68.6667A4 4 0 0 1 411.3333 72.6667L411.3333 90.6667A4 4 0 0 1 407.3333 94.6667L361.1111 94.6667L361.1111 68.6667" fill="#B8503A"></path><text dominant-baseline="central" text-anchor="start" xml:space="preserve" transform="translate(115 248.3333)" fill="#FFFFFF" fill-opacity="0.5" style="font-size: 11px; font-family: WorkSans, &quot;Noto Sans CJK SC&quot;, &quot;WenQuanYi Micro Hei&quot;, &quot;PingFang SC&quot;, &quot;Microsoft YaHei&quot;, sans-serif; font-weight: 600;">×7 失败</text><text dominant-baseline="central" text-anchor="start" xml:space="preserve" transform="translate(115 165)" fill="#FFFFFF" fill-opacity="0.5" style="font-size: 11px; font-family: WorkSans, &quot;Noto Sans CJK SC&quot;, &quot;WenQuanYi Micro Hei&quot;, &quot;PingFang SC&quot;, &quot;Microsoft YaHei&quot;, sans-serif; font-weight: 600;">×3 失败</text><text dominant-baseline="central" text-anchor="start" xml:space="preserve" transform="translate(115 81.6667)" fill="#FFFFFF" fill-opacity="0.5" style="font-size: 11px; font-family: WorkSans, &quot;Noto Sans CJK SC&quot;, &quot;WenQuanYi Micro Hei&quot;, &quot;PingFang SC&quot;, &quot;Microsoft YaHei&quot;, sans-serif; font-weight: 600;">×5 失败</text><text dominant-baseline="central" text-anchor="start" xml:space="preserve" transform="translate(516.7778 248.3333)" fill="#B8503A" style="font-size: 12px; font-family: WorkSans, &quot;Noto Sans CJK SC&quot;, &quot;WenQuanYi Micro Hei&quot;, &quot;PingFang SC&quot;, &quot;Microsoft YaHei&quot;, sans-serif; font-weight: 700;">v8.0 跑通</text><text dominant-baseline="central" text-anchor="start" xml:space="preserve" transform="translate(315.8889 165)" fill="#B8503A" style="font-size: 12px; font-family: WorkSans, &quot;Noto Sans CJK SC&quot;, &quot;WenQuanYi Micro Hei&quot;, &quot;PingFang SC&quot;, &quot;Microsoft YaHei&quot;, sans-serif; font-weight: 700;">v4.0 跑通</text><text dominant-baseline="central" text-anchor="start" xml:space="preserve" transform="translate(416.3333 81.6667)" fill="#B8503A" style="font-size: 12px; font-family: WorkSans, &quot;Noto Sans CJK SC&quot;, &quot;WenQuanYi Micro Hei&quot;, &quot;PingFang SC&quot;, &quot;Microsoft YaHei&quot;, sans-serif; font-weight: 700;">v6.0 跑通(示意)</text><path d="M-5 -5l310 0l0 24l-310 0Z" transform="translate(166 9)" fill="rgb(0,0,0)" fill-opacity="0" stroke="#ccc" stroke-width="0"></path><path d="M3.5 0L10.5 0A3.5 3.5 0 0 1 14 3.5L14 10.5A3.5 3.5 0 0 1 10.5 14L3.5 14A3.5 3.5 0 0 1 0 10.5L0 3.5A3.5 3.5 0 0 1 3.5 0" transform="translate(166 9)" fill="#6F6557" fill-opacity="0.5"></path><text dominant-baseline="central" text-anchor="start" x="19" y="7" transform="translate(166 9)" fill="#6F6557" style="font-size: 12px; font-family: WorkSans, &quot;Noto Sans CJK SC&quot;, &quot;WenQuanYi Micro Hei&quot;, &quot;PingFang SC&quot;, &quot;Microsoft YaHei&quot;, sans-serif;">失败迭代（走过的弯路）</text><path d="M0 0l151 0l0 14l-151 0Z" transform="translate(166 9)" fill="transparent"></path><path d="M3.5 0L10.5 0A3.5 3.5 0 0 1 14 3.5L14 10.5A3.5 3.5 0 0 1 10.5 14L3.5 14A3.5 3.5 0 0 1 0 10.5L0 3.5A3.5 3.5 0 0 1 3.5 0" transform="translate(327 9)" fill="#B8503A"></path><text dominant-baseline="central" text-anchor="start" x="19" y="7" transform="translate(327 9)" fill="#6F6557" style="font-size: 12px; font-family: WorkSans, &quot;Noto Sans CJK SC&quot;, &quot;WenQuanYi Micro Hei&quot;, &quot;PingFang SC&quot;, &quot;Microsoft YaHei&quot;, sans-serif;">成功版本（最终跑通）</text><path d="M0 0l139 0l0 14l-139 0Z" transform="translate(327 9)" fill="transparent"></path></g></svg><div style="position: absolute !important; visibility: hidden !important; padding: 0px !important; margin: 0px !important; border-width: 0px !important; user-select: none !important; width: 0px !important; height: 0px !important; inset: 0px auto auto 0px !important;"></div><div style="position: absolute !important; visibility: hidden !important; padding: 0px !important; margin: 0px !important; border-width: 0px !important; user-select: none !important; width: 0px !important; height: 0px !important; inset: 0px 0px auto auto !important;"></div><div style="position: absolute !important; visibility: hidden !important; padding: 0px !important; margin: 0px !important; border-width: 0px !important; user-select: none !important; width: 0px !important; height: 0px !important; inset: auto auto 0px 0px !important;"></div><div style="position: absolute !important; visibility: hidden !important; padding: 0px !important; margin: 0px !important; border-width: 0px !important; user-select: none !important; width: 0px !important; height: 0px !important; inset: auto 0px 0px auto !important;"></div></div><div style="position: relative; overflow: hidden; width: 100px; height: 320px;"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" baseProfile="full" width="100" height="320" style="position: absolute; left: 0px; top: 0px; user-select: none;"><rect width="100" height="320" x="0" y="0" fill="none"></rect><g><path d="M30.5 40L30.5 290" fill="transparent" stroke="#E4D9C4" stroke-dasharray="4,2"></path><path d="M48.5 40L48.5 290" fill="transparent" stroke="#E4D9C4" stroke-dasharray="4,2"></path><path d="M65.5 40L65.5 290" fill="transparent" stroke="#E4D9C4" stroke-dasharray="4,2"></path><path d="M83.5 40L83.5 290" fill="transparent" stroke="#E4D9C4" stroke-dasharray="4,2"></path><path d="M101.5 40L101.5 290" fill="transparent" stroke="#E4D9C4" stroke-dasharray="4,2"></path><path d="M110.5 40L110.5 290" fill="transparent" stroke="#E4D9C4" stroke-dasharray="4,2"></path><path d="M30.5 290L30.5 40" fill="transparent" stroke="#E4D9C4" stroke-linecap="round"></path><text dominant-baseline="central" text-anchor="end" transform="translate(22 248.3333)" fill="#2A2620" style="font-size: 13px; font-family: WorkSans, &quot;Noto Sans CJK SC&quot;, &quot;WenQuanYi Micro Hei&quot;, &quot;PingFang SC&quot;, &quot;Microsoft YaHei&quot;, sans-serif; font-weight: 600;">越南签证申请</text><text dominant-baseline="central" text-anchor="end" xml:space="preserve" transform="translate(22 165)" fill="#2A2620" style="font-size: 13px; font-family: WorkSans, &quot;Noto Sans CJK SC&quot;, &quot;WenQuanYi Micro Hei&quot;, &quot;PingFang SC&quot;, &quot;Microsoft YaHei&quot;, sans-serif; font-weight: 600;">AI 视频生成</text><text dominant-baseline="central" text-anchor="end" xml:space="preserve" transform="translate(22 81.6667)" fill="#2A2620" style="font-size: 13px; font-family: WorkSans, &quot;Noto Sans CJK SC&quot;, &quot;WenQuanYi Micro Hei&quot;, &quot;PingFang SC&quot;, &quot;Microsoft YaHei&quot;, sans-serif; font-weight: 600;">VPN 下载</text><text dominant-baseline="central" text-anchor="middle" xml:space="preserve" y="5.5" transform="translate(47.7778 298)" fill="#6F6557" style="font-size: 11px; font-family: WorkSans, &quot;Noto Sans CJK SC&quot;, &quot;WenQuanYi Micro Hei&quot;, &quot;PingFang SC&quot;, &quot;Microsoft YaHei&quot;, sans-serif;">2 版</text><text dominant-baseline="central" text-anchor="middle" xml:space="preserve" y="5.5" transform="translate(65.5556 298)" fill="#6F6557" style="font-size: 11px; font-family: WorkSans, &quot;Noto Sans CJK SC&quot;, &quot;WenQuanYi Micro Hei&quot;, &quot;PingFang SC&quot;, &quot;Microsoft YaHei&quot;, sans-serif;">4 版</text><text dominant-baseline="central" text-anchor="middle" xml:space="preserve" y="5.5" transform="translate(83.3333 298)" fill="#6F6557" style="font-size: 11px; font-family: WorkSans, &quot;Noto Sans CJK SC&quot;, &quot;WenQuanYi Micro Hei&quot;, &quot;PingFang SC&quot;, &quot;Microsoft YaHei&quot;, sans-serif;">6 版</text><text dominant-baseline="central" text-anchor="middle" xml:space="preserve" y="5.5" transform="translate(101.1111 298)" fill="#6F6557" style="font-size: 11px; font-family: WorkSans, &quot;Noto Sans CJK SC&quot;, &quot;WenQuanYi Micro Hei&quot;, &quot;PingFang SC&quot;, &quot;Microsoft YaHei&quot;, sans-serif;">8 版</text><path d="M34 235.3333L92.2222 235.3333L92.2222 261.3333L34 261.3333A4 4 0 0 1 30 257.3333L30 239.3333A4 4 0 0 1 34 235.3333" fill="#6F6557" fill-opacity="0.5"></path><path d="M34 152L56.6667 152L56.6667 178L34 178A4 4 0 0 1 30 174L30 156A4 4 0 0 1 34 152" fill="#6F6557" fill-opacity="0.5"></path><path d="M34 68.6667L74.4444 68.6667L74.4444 94.6667L34 94.6667A4 4 0 0 1 30 90.6667L30 72.6667A4 4 0 0 1 34 68.6667" fill="#6F6557" fill-opacity="0.5"></path><path d="M92.2222 235.3333L97.1111 235.3333A4 4 0 0 1 101.1111 239.3333L101.1111 257.3333A4 4 0 0 1 97.1111 261.3333L92.2222 261.3333L92.2222 235.3333" fill="#B8503A"></path><path d="M56.6667 152L61.5556 152A4 4 0 0 1 65.5556 156L65.5556 174A4 4 0 0 1 61.5556 178L56.6667 178L56.6667 152" fill="#B8503A"></path><path d="M74.4444 68.6667L79.3333 68.6667A4 4 0 0 1 83.3333 72.6667L83.3333 90.6667A4 4 0 0 1 79.3333 94.6667L74.4444 94.6667L74.4444 68.6667" fill="#B8503A"></path><text dominant-baseline="central" text-anchor="start" xml:space="preserve" transform="translate(35 248.3333)" fill="#FFFFFF" fill-opacity="0.5" style="font-size: 11px; font-family: WorkSans, &quot;Noto Sans CJK SC&quot;, &quot;WenQuanYi Micro Hei&quot;, &quot;PingFang SC&quot;, &quot;Microsoft YaHei&quot;, sans-serif; font-weight: 600;">×7 失败</text><text dominant-baseline="central" text-anchor="start" xml:space="preserve" transform="translate(35 165)" fill="#FFFFFF" fill-opacity="0.5" style="font-size: 11px; font-family: WorkSans, &quot;Noto Sans CJK SC&quot;, &quot;WenQuanYi Micro Hei&quot;, &quot;PingFang SC&quot;, &quot;Microsoft YaHei&quot;, sans-serif; font-weight: 600;">×3 失败</text><text dominant-baseline="central" text-anchor="start" xml:space="preserve" transform="translate(35 81.6667)" fill="#FFFFFF" fill-opacity="0.5" style="font-size: 11px; font-family: WorkSans, &quot;Noto Sans CJK SC&quot;, &quot;WenQuanYi Micro Hei&quot;, &quot;PingFang SC&quot;, &quot;Microsoft YaHei&quot;, sans-serif; font-weight: 600;">×5 失败</text><text dominant-baseline="central" text-anchor="start" xml:space="preserve" transform="translate(106.1111 248.3333)" fill="#B8503A" style="font-size: 12px; font-family: WorkSans, &quot;Noto Sans CJK SC&quot;, &quot;WenQuanYi Micro Hei&quot;, &quot;PingFang SC&quot;, &quot;Microsoft YaHei&quot;, sans-serif; font-weight: 700;">v8.0 跑通</text><text dominant-baseline="central" text-anchor="start" xml:space="preserve" transform="translate(70.5556 165)" fill="#B8503A" style="font-size: 12px; font-family: WorkSans, &quot;Noto Sans CJK SC&quot;, &quot;WenQuanYi Micro Hei&quot;, &quot;PingFang SC&quot;, &quot;Microsoft YaHei&quot;, sans-serif; font-weight: 700;">v4.0 跑通</text><text dominant-baseline="central" text-anchor="start" xml:space="preserve" transform="translate(88.3333 81.6667)" fill="#B8503A" style="font-size: 12px; font-family: WorkSans, &quot;Noto Sans CJK SC&quot;, &quot;WenQuanYi Micro Hei&quot;, &quot;PingFang SC&quot;, &quot;Microsoft YaHei&quot;, sans-serif; font-weight: 700;">v6.0 跑通(示意)</text><path d="M-5 -5l161 0l0 48l-161 0Z" transform="translate(-25.5 9)" fill="rgb(0,0,0)" fill-opacity="0" stroke="#ccc" stroke-width="0"></path><path d="M3.5 0L10.5 0A3.5 3.5 0 0 1 14 3.5L14 10.5A3.5 3.5 0 0 1 10.5 14L3.5 14A3.5 3.5 0 0 1 0 10.5L0 3.5A3.5 3.5 0 0 1 3.5 0" transform="translate(-25.5 9)" fill="#6F6557" fill-opacity="0.5"></path><text dominant-baseline="central" text-anchor="start" x="19" y="7" transform="translate(-25.5 9)" fill="#6F6557" style="font-size: 12px; font-family: WorkSans, &quot;Noto Sans CJK SC&quot;, &quot;WenQuanYi Micro Hei&quot;, &quot;PingFang SC&quot;, &quot;Microsoft YaHei&quot;, sans-serif;">失败迭代（走过的弯路）</text><path d="M0 0l151 0l0 14l-151 0Z" transform="translate(-25.5 9)" fill="transparent"></path><path d="M3.5 0L10.5 0A3.5 3.5 0 0 1 14 3.5L14 10.5A3.5 3.5 0 0 1 10.5 14L3.5 14A3.5 3.5 0 0 1 0 10.5L0 3.5A3.5 3.5 0 0 1 3.5 0" transform="translate(-25.5 33)" fill="#B8503A"></path><text dominant-baseline="central" text-anchor="start" x="19" y="7" transform="translate(-25.5 33)" fill="#6F6557" style="font-size: 12px; font-family: WorkSans, &quot;Noto Sans CJK SC&quot;, &quot;WenQuanYi Micro Hei&quot;, &quot;PingFang SC&quot;, &quot;Microsoft YaHei&quot;, sans-serif;">成功版本（最终跑通）</text><path d="M0 0l139 0l0 14l-139 0Z" transform="translate(-25.5 33)" fill="transparent"></path></g></svg><div style="position: absolute !important; visibility: hidden !important; padding: 0px !important; margin: 0px !important; border-width: 0px !important; user-select: none !important; width: 0px !important; height: 0px !important; inset: 0px auto auto 0px !important;"></div><div style="position: absolute !important; visibility: hidden !important; padding: 0px !important; margin: 0px !important; border-width: 0px !important; user-select: none !important; width: 0px !important; height: 0px !important; inset: 0px 0px auto auto !important;"></div><div style="position: absolute !important; visibility: hidden !important; padding: 0px !important; margin: 0px !important; border-width: 0px !important; user-select: none !important; width: 0px !important; height: 0px !important; inset: auto auto 0px 0px !important;"></div><div style="position: absolute !important; visibility: hidden !important; padding: 0px !important; margin: 0px !important; border-width: 0px !important; user-select: none !important; width: 0px !important; height: 0px !important; inset: auto 0px 0px auto !important;"></div></div></div>
+      </div>
+    </figure>
+    <p>这张图日后可以变成栏目的固定视觉：每篇「迭代志」开头都放一张属于自己的"版本条形图"，让读者一眼看到"这事磨了几版"。它同时是给读者的承诺，也是给自己的提醒——<mark class="key">成功那一版之所以是赤色，是因为前面那些灰色的版次替它交了学费。</mark></p>
+  </div>
+</section>
+
+<!-- ============ 08 时间线 ============ -->
+<section>
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="sec-num">08 — 演进时间线</span>
+      <h2>这个号的<span class="em">来路与去向</span></h2>
+      <p class="sec-lead">把过去、现在、未来串成一条线，转型才不突兀。</p>
+    </div>
+    <p>不必否定过去——大学时期的那批浅显观点和比赛作品，是这个号的"v1.0 遗产"。把它们郑重归档，反而能衬托出后来的成长弧线。</p>
+    <figure class="diagram">
+      <pre class="mermaid" data-processed="true"><svg id="mermaid-1786112030281" width="100%" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" style="max-width: 1835.45703125px;" viewBox="-59.15234375 -61.5 1835.45703125 580.7312622070312" role="graphics-document document" aria-roledescription="timeline"><style>#mermaid-1786112030281{font-family:"trebuchet ms",verdana,arial,sans-serif;font-size:16px;fill:#000000;}#mermaid-1786112030281 .error-icon{fill:#552222;}#mermaid-1786112030281 .error-text{fill:#552222;stroke:#552222;}#mermaid-1786112030281 .edge-thickness-normal{stroke-width:1px;}#mermaid-1786112030281 .edge-thickness-thick{stroke-width:3.5px;}#mermaid-1786112030281 .edge-pattern-solid{stroke-dasharray:0;}#mermaid-1786112030281 .edge-thickness-invisible{stroke-width:0;fill:none;}#mermaid-1786112030281 .edge-pattern-dashed{stroke-dasharray:3;}#mermaid-1786112030281 .edge-pattern-dotted{stroke-dasharray:2;}#mermaid-1786112030281 .marker{fill:#666;stroke:#666;}#mermaid-1786112030281 .marker.cross{stroke:#666;}#mermaid-1786112030281 svg{font-family:"trebuchet ms",verdana,arial,sans-serif;font-size:16px;}#mermaid-1786112030281 p{margin:0;}#mermaid-1786112030281 .edge{stroke-width:3;}#mermaid-1786112030281 .section--1 rect,#mermaid-1786112030281 .section--1 path,#mermaid-1786112030281 .section--1 circle,#mermaid-1786112030281 .section--1 path{fill:#555;}#mermaid-1786112030281 .section--1 text{fill:#F4F4F4;}#mermaid-1786112030281 .node-icon--1{font-size:40px;color:#F4F4F4;}#mermaid-1786112030281 .section-edge--1{stroke:#555;}#mermaid-1786112030281 .edge-depth--1{stroke-width:17;}#mermaid-1786112030281 .section--1 line{stroke:#aaaaaa;stroke-width:3;}#mermaid-1786112030281 .lineWrapper line{stroke:#F4F4F4;}#mermaid-1786112030281 .disabled,#mermaid-1786112030281 .disabled circle,#mermaid-1786112030281 .disabled text{fill:lightgray;}#mermaid-1786112030281 .disabled text{fill:#efefef;}#mermaid-1786112030281 .section-0 rect,#mermaid-1786112030281 .section-0 path,#mermaid-1786112030281 .section-0 circle,#mermaid-1786112030281 .section-0 path{fill:#F4F4F4;}#mermaid-1786112030281 .section-0 text{fill:#333;}#mermaid-1786112030281 .node-icon-0{font-size:40px;color:#333;}#mermaid-1786112030281 .section-edge-0{stroke:#F4F4F4;}#mermaid-1786112030281 .edge-depth-0{stroke-width:14;}#mermaid-1786112030281 .section-0 line{stroke:#0b0b0b;stroke-width:3;}#mermaid-1786112030281 .lineWrapper line{stroke:#333;}#mermaid-1786112030281 .disabled,#mermaid-1786112030281 .disabled circle,#mermaid-1786112030281 .disabled text{fill:lightgray;}#mermaid-1786112030281 .disabled text{fill:#efefef;}#mermaid-1786112030281 .section-1 rect,#mermaid-1786112030281 .section-1 path,#mermaid-1786112030281 .section-1 circle,#mermaid-1786112030281 .section-1 path{fill:#555;}#mermaid-1786112030281 .section-1 text{fill:#F4F4F4;}#mermaid-1786112030281 .node-icon-1{font-size:40px;color:#F4F4F4;}#mermaid-1786112030281 .section-edge-1{stroke:#555;}#mermaid-1786112030281 .edge-depth-1{stroke-width:11;}#mermaid-1786112030281 .section-1 line{stroke:#aaaaaa;stroke-width:3;}#mermaid-1786112030281 .lineWrapper line{stroke:#F4F4F4;}#mermaid-1786112030281 .disabled,#mermaid-1786112030281 .disabled circle,#mermaid-1786112030281 .disabled text{fill:lightgray;}#mermaid-1786112030281 .disabled text{fill:#efefef;}#mermaid-1786112030281 .section-2 rect,#mermaid-1786112030281 .section-2 path,#mermaid-1786112030281 .section-2 circle,#mermaid-1786112030281 .section-2 path{fill:#BBB;}#mermaid-1786112030281 .section-2 text{fill:#333;}#mermaid-1786112030281 .node-icon-2{font-size:40px;color:#333;}#mermaid-1786112030281 .section-edge-2{stroke:#BBB;}#mermaid-1786112030281 .edge-depth-2{stroke-width:8;}#mermaid-1786112030281 .section-2 line{stroke:#444444;stroke-width:3;}#mermaid-1786112030281 .lineWrapper line{stroke:#333;}#mermaid-1786112030281 .disabled,#mermaid-1786112030281 .disabled circle,#mermaid-1786112030281 .disabled text{fill:lightgray;}#mermaid-1786112030281 .disabled text{fill:#efefef;}#mermaid-1786112030281 .section-3 rect,#mermaid-1786112030281 .section-3 path,#mermaid-1786112030281 .section-3 circle,#mermaid-1786112030281 .section-3 path{fill:#777;}#mermaid-1786112030281 .section-3 text{fill:#333;}#mermaid-1786112030281 .node-icon-3{font-size:40px;color:#333;}#mermaid-1786112030281 .section-edge-3{stroke:#777;}#mermaid-1786112030281 .edge-depth-3{stroke-width:5;}#mermaid-1786112030281 .section-3 line{stroke:#888888;stroke-width:3;}#mermaid-1786112030281 .lineWrapper line{stroke:#333;}#mermaid-1786112030281 .disabled,#mermaid-1786112030281 .disabled circle,#mermaid-1786112030281 .disabled text{fill:lightgray;}#mermaid-1786112030281 .disabled text{fill:#efefef;}#mermaid-1786112030281 .section-4 rect,#mermaid-1786112030281 .section-4 path,#mermaid-1786112030281 .section-4 circle,#mermaid-1786112030281 .section-4 path{fill:#999;}#mermaid-1786112030281 .section-4 text{fill:#333;}#mermaid-1786112030281 .node-icon-4{font-size:40px;color:#333;}#mermaid-1786112030281 .section-edge-4{stroke:#999;}#mermaid-1786112030281 .edge-depth-4{stroke-width:2;}#mermaid-1786112030281 .section-4 line{stroke:#666666;stroke-width:3;}#mermaid-1786112030281 .lineWrapper line{stroke:#333;}#mermaid-1786112030281 .disabled,#mermaid-1786112030281 .disabled circle,#mermaid-1786112030281 .disabled text{fill:lightgray;}#mermaid-1786112030281 .disabled text{fill:#efefef;}#mermaid-1786112030281 .section-5 rect,#mermaid-1786112030281 .section-5 path,#mermaid-1786112030281 .section-5 circle,#mermaid-1786112030281 .section-5 path{fill:#DDD;}#mermaid-1786112030281 .section-5 text{fill:#333;}#mermaid-1786112030281 .node-icon-5{font-size:40px;color:#333;}#mermaid-1786112030281 .section-edge-5{stroke:#DDD;}#mermaid-1786112030281 .edge-depth-5{stroke-width:-1;}#mermaid-1786112030281 .section-5 line{stroke:#222222;stroke-width:3;}#mermaid-1786112030281 .lineWrapper line{stroke:#333;}#mermaid-1786112030281 .disabled,#mermaid-1786112030281 .disabled circle,#mermaid-1786112030281 .disabled text{fill:lightgray;}#mermaid-1786112030281 .disabled text{fill:#efefef;}#mermaid-1786112030281 .section-6 rect,#mermaid-1786112030281 .section-6 path,#mermaid-1786112030281 .section-6 circle,#mermaid-1786112030281 .section-6 path{fill:#FFF;}#mermaid-1786112030281 .section-6 text{fill:#333;}#mermaid-1786112030281 .node-icon-6{font-size:40px;color:#333;}#mermaid-1786112030281 .section-edge-6{stroke:#FFF;}#mermaid-1786112030281 .edge-depth-6{stroke-width:-4;}#mermaid-1786112030281 .section-6 line{stroke:#000000;stroke-width:3;}#mermaid-1786112030281 .lineWrapper line{stroke:#333;}#mermaid-1786112030281 .disabled,#mermaid-1786112030281 .disabled circle,#mermaid-1786112030281 .disabled text{fill:lightgray;}#mermaid-1786112030281 .disabled text{fill:#efefef;}#mermaid-1786112030281 .section-7 rect,#mermaid-1786112030281 .section-7 path,#mermaid-1786112030281 .section-7 circle,#mermaid-1786112030281 .section-7 path{fill:#DDD;}#mermaid-1786112030281 .section-7 text{fill:#333;}#mermaid-1786112030281 .node-icon-7{font-size:40px;color:#333;}#mermaid-1786112030281 .section-edge-7{stroke:#DDD;}#mermaid-1786112030281 .edge-depth-7{stroke-width:-7;}#mermaid-1786112030281 .section-7 line{stroke:#222222;stroke-width:3;}#mermaid-1786112030281 .lineWrapper line{stroke:#333;}#mermaid-1786112030281 .disabled,#mermaid-1786112030281 .disabled circle,#mermaid-1786112030281 .disabled text{fill:lightgray;}#mermaid-1786112030281 .disabled text{fill:#efefef;}#mermaid-1786112030281 .section-8 rect,#mermaid-1786112030281 .section-8 path,#mermaid-1786112030281 .section-8 circle,#mermaid-1786112030281 .section-8 path{fill:#BBB;}#mermaid-1786112030281 .section-8 text{fill:#333;}#mermaid-1786112030281 .node-icon-8{font-size:40px;color:#333;}#mermaid-1786112030281 .section-edge-8{stroke:#BBB;}#mermaid-1786112030281 .edge-depth-8{stroke-width:-10;}#mermaid-1786112030281 .section-8 line{stroke:#444444;stroke-width:3;}#mermaid-1786112030281 .lineWrapper line{stroke:#333;}#mermaid-1786112030281 .disabled,#mermaid-1786112030281 .disabled circle,#mermaid-1786112030281 .disabled text{fill:lightgray;}#mermaid-1786112030281 .disabled text{fill:#efefef;}#mermaid-1786112030281 .section-9 rect,#mermaid-1786112030281 .section-9 path,#mermaid-1786112030281 .section-9 circle,#mermaid-1786112030281 .section-9 path{fill:#999;}#mermaid-1786112030281 .section-9 text{fill:#333;}#mermaid-1786112030281 .node-icon-9{font-size:40px;color:#333;}#mermaid-1786112030281 .section-edge-9{stroke:#999;}#mermaid-1786112030281 .edge-depth-9{stroke-width:-13;}#mermaid-1786112030281 .section-9 line{stroke:#666666;stroke-width:3;}#mermaid-1786112030281 .lineWrapper line{stroke:#333;}#mermaid-1786112030281 .disabled,#mermaid-1786112030281 .disabled circle,#mermaid-1786112030281 .disabled text{fill:lightgray;}#mermaid-1786112030281 .disabled text{fill:#efefef;}#mermaid-1786112030281 .section-10 rect,#mermaid-1786112030281 .section-10 path,#mermaid-1786112030281 .section-10 circle,#mermaid-1786112030281 .section-10 path{fill:#777;}#mermaid-1786112030281 .section-10 text{fill:#333;}#mermaid-1786112030281 .node-icon-10{font-size:40px;color:#333;}#mermaid-1786112030281 .section-edge-10{stroke:#777;}#mermaid-1786112030281 .edge-depth-10{stroke-width:-16;}#mermaid-1786112030281 .section-10 line{stroke:#888888;stroke-width:3;}#mermaid-1786112030281 .lineWrapper line{stroke:#333;}#mermaid-1786112030281 .disabled,#mermaid-1786112030281 .disabled circle,#mermaid-1786112030281 .disabled text{fill:lightgray;}#mermaid-1786112030281 .disabled text{fill:#efefef;}#mermaid-1786112030281 .section-root rect,#mermaid-1786112030281 .section-root path,#mermaid-1786112030281 .section-root circle{fill:hsl(0, 0%, 70.6862745098%);}#mermaid-1786112030281 .section-root text{fill:#333;}#mermaid-1786112030281 .icon-container{height:100%;display:flex;justify-content:center;align-items:center;}#mermaid-1786112030281 .edge{fill:none;}#mermaid-1786112030281 .eventWrapper{filter:brightness(120%);}#mermaid-1786112030281 :root{--mermaid-font-family:"trebuchet ms",verdana,arial,sans-serif;}</style><g></g><g></g><defs><marker id="arrowhead" refX="5" refY="2" markerWidth="6" markerHeight="4" orient="auto"><path d="M 0,0 V 4 L6,2 Z"></path></marker></defs><g transform="translate(100, 50)"><g class="timeline-node section--1"><g><path id="node-undefined" class="node-bkg node-undefined" d="M0 62.3078125 v-57.3078125 q0,-5 5,-5 h380 q5,0 5,5 v62.3078125 H0 Z"></path><line class="node-line--1" x1="0" y1="67.3078125" x2="390" y2="67.3078125"></line></g><g transform="translate(195, 10)"><text dy="1em" alignment-baseline="middle" dominant-baseline="middle" text-anchor="middle"><tspan x="0" dy="1em">过去</tspan></text></g></g></g><g class="taskWrapper" transform="translate(100, 167.3078125)"><g class="timeline-node section--1"><g><path id="node-undefined" class="node-bkg node-undefined" d="M0 62.3078125 v-57.3078125 q0,-5 5,-5 h180 q5,0 5,5 v62.3078125 H0 Z"></path><line class="node-line--1" x1="0" y1="67.3078125" x2="190" y2="67.3078125"></line></g><g transform="translate(95, 10)"><text dy="1em" alignment-baseline="middle" dominant-baseline="middle" text-anchor="middle"><tspan x="0" dy="1em">大学时期</tspan></text></g></g></g><g class="lineWrapper"><line x1="195" y1="234.61562500000002" x2="195" y2="469.23125000000005" stroke-width="2" stroke="black" marker-end="url(#arrowhead)" stroke-dasharray="5,5"></line></g><g class="eventWrapper" transform="translate(100, 367.3078125)"><g class="timeline-node section--1"><g><path id="node-undefined" class="node-bkg node-undefined" d="M0 45 v-40 q0,-5 5,-5 h180 q5,0 5,5 v45 H0 Z"></path><line class="node-line--1" x1="0" y1="50" x2="190" y2="50"></line></g><g transform="translate(95, 10)"><text dy="1em" alignment-baseline="middle" dominant-baseline="middle" text-anchor="middle"><tspan x="0" dy="1em"></tspan><tspan x="0" dy="1.1em">计算机大赛开创《游子吟之孝》&lt;br/&gt;留下作品与浅显观点</tspan></text></g></g></g><g class="taskWrapper" transform="translate(300, 167.3078125)"><g class="timeline-node section--1"><g><path id="node-undefined" class="node-bkg node-undefined" d="M0 62.3078125 v-57.3078125 q0,-5 5,-5 h180 q5,0 5,5 v62.3078125 H0 Z"></path><line class="node-line--1" x1="0" y1="67.3078125" x2="190" y2="67.3078125"></line></g><g transform="translate(95, 10)"><text dy="1em" alignment-baseline="middle" dominant-baseline="middle" text-anchor="middle"><tspan x="0" dy="1em">沉寂期</tspan></text></g></g></g><g class="lineWrapper"><line x1="395" y1="234.61562500000002" x2="395" y2="469.23125000000005" stroke-width="2" stroke="black" marker-end="url(#arrowhead)" stroke-dasharray="5,5"></line></g><g class="eventWrapper" transform="translate(300, 367.3078125)"><g class="timeline-node section--1"><g><path id="node-undefined" class="node-bkg node-undefined" d="M0 45 v-40 q0,-5 5,-5 h180 q5,0 5,5 v45 H0 Z"></path><line class="node-line--1" x1="0" y1="50" x2="190" y2="50"></line></g><g transform="translate(95, 10)"><text dy="1em" alignment-baseline="middle" dominant-baseline="middle" text-anchor="middle"><tspan x="0" dy="1em"></tspan><tspan x="0" dy="1.1em">项目结束，号随比赛一起沉睡</tspan></text></g></g></g><g transform="translate(500, 50)"><g class="timeline-node section-0"><g><path id="node-undefined" class="node-bkg node-undefined" d="M0 62.3078125 v-57.3078125 q0,-5 5,-5 h380 q5,0 5,5 v62.3078125 H0 Z"></path><line class="node-line-0" x1="0" y1="67.3078125" x2="390" y2="67.3078125"></line></g><g transform="translate(195, 10)"><text dy="1em" alignment-baseline="middle" dominant-baseline="middle" text-anchor="middle"><tspan x="0" dy="1em">现在</tspan></text></g></g></g><g class="taskWrapper" transform="translate(500, 167.3078125)"><g class="timeline-node section-0"><g><path id="node-undefined" class="node-bkg node-undefined" d="M0 62.3078125 v-57.3078125 q0,-5 5,-5 h180 q5,0 5,5 v62.3078125 H0 Z"></path><line class="node-line-0" x1="0" y1="67.3078125" x2="190" y2="67.3078125"></line></g><g transform="translate(95, 10)"><text dy="1em" alignment-baseline="middle" dominant-baseline="middle" text-anchor="middle"><tspan x="0" dy="1em">觉醒</tspan></text></g></g></g><g class="lineWrapper"><line x1="595" y1="234.61562500000002" x2="595" y2="469.23125000000005" stroke-width="2" stroke="black" marker-end="url(#arrowhead)" stroke-dasharray="5,5"></line></g><g class="eventWrapper" transform="translate(500, 367.3078125)"><g class="timeline-node section-0"><g><path id="node-undefined" class="node-bkg node-undefined" d="M0 45 v-40 q0,-5 5,-5 h180 q5,0 5,5 v45 H0 Z"></path><line class="node-line-0" x1="0" y1="50" x2="190" y2="50"></line></g><g transform="translate(95, 10)"><text dy="1em" alignment-baseline="middle" dominant-baseline="middle" text-anchor="middle"><tspan x="0" dy="1em"></tspan><tspan x="0" dy="1.1em">意识到这是被浪费的资源&lt;br/&gt;决心盘活</tspan></text></g></g></g><g class="taskWrapper" transform="translate(700, 167.3078125)"><g class="timeline-node section-0"><g><path id="node-undefined" class="node-bkg node-undefined" d="M0 62.3078125 v-57.3078125 q0,-5 5,-5 h180 q5,0 5,5 v62.3078125 H0 Z"></path><line class="node-line-0" x1="0" y1="67.3078125" x2="190" y2="67.3078125"></line></g><g transform="translate(95, 10)"><text dy="1em" alignment-baseline="middle" dominant-baseline="middle" text-anchor="middle"><tspan x="0" dy="1em">转型</tspan></text></g></g></g><g class="lineWrapper"><line x1="795" y1="234.61562500000002" x2="795" y2="469.23125000000005" stroke-width="2" stroke="black" marker-end="url(#arrowhead)" stroke-dasharray="5,5"></line></g><g class="eventWrapper" transform="translate(700, 367.3078125)"><g class="timeline-node section-0"><g><path id="node-undefined" class="node-bkg node-undefined" d="M0 45 v-40 q0,-5 5,-5 h180 q5,0 5,5 v45 H0 Z"></path><line class="node-line-0" x1="0" y1="50" x2="190" y2="50"></line></g><g transform="translate(95, 10)"><text dy="1em" alignment-baseline="middle" dominant-baseline="middle" text-anchor="middle"><tspan x="0" dy="1em"></tspan><tspan x="0" dy="1.1em">重新定位为「开源式个人成长档案」&lt;br/&gt;更名《游子行迹》</tspan></text></g></g></g><g transform="translate(900, 50)"><g class="timeline-node section-1"><g><path id="node-undefined" class="node-bkg node-undefined" d="M0 62.3078125 v-57.3078125 q0,-5 5,-5 h580 q5,0 5,5 v62.3078125 H0 Z"></path><line class="node-line-1" x1="0" y1="67.3078125" x2="590" y2="67.3078125"></line></g><g transform="translate(295, 10)"><text dy="1em" alignment-baseline="middle" dominant-baseline="middle" text-anchor="middle"><tspan x="0" dy="1em">未来</tspan></text></g></g></g><g class="taskWrapper" transform="translate(900, 167.3078125)"><g class="timeline-node section-1"><g><path id="node-undefined" class="node-bkg node-undefined" d="M0 62.3078125 v-57.3078125 q0,-5 5,-5 h180 q5,0 5,5 v62.3078125 H0 Z"></path><line class="node-line-1" x1="0" y1="67.3078125" x2="190" y2="67.3078125"></line></g><g transform="translate(95, 10)"><text dy="1em" alignment-baseline="middle" dominant-baseline="middle" text-anchor="middle"><tspan x="0" dy="1em">起步期</tspan></text></g></g></g><g class="lineWrapper"><line x1="995" y1="234.61562500000002" x2="995" y2="469.23125000000005" stroke-width="2" stroke="black" marker-end="url(#arrowhead)" stroke-dasharray="5,5"></line></g><g class="eventWrapper" transform="translate(900, 367.3078125)"><g class="timeline-node section-1"><g><path id="node-undefined" class="node-bkg node-undefined" d="M0 45 v-40 q0,-5 5,-5 h180 q5,0 5,5 v45 H0 Z"></path><line class="node-line-1" x1="0" y1="50" x2="190" y2="50"></line></g><g transform="translate(95, 10)"><text dy="1em" alignment-baseline="middle" dominant-baseline="middle" text-anchor="middle"><tspan x="0" dy="1em"></tspan><tspan x="0" dy="1.1em">用真实案例开栏（VPN/签证/AI视频）</tspan></text></g></g></g><g class="taskWrapper" transform="translate(1100, 167.3078125)"><g class="timeline-node section-1"><g><path id="node-undefined" class="node-bkg node-undefined" d="M0 62.3078125 v-57.3078125 q0,-5 5,-5 h180 q5,0 5,5 v62.3078125 H0 Z"></path><line class="node-line-1" x1="0" y1="67.3078125" x2="190" y2="67.3078125"></line></g><g transform="translate(95, 10)"><text dy="1em" alignment-baseline="middle" dominant-baseline="middle" text-anchor="middle"><tspan x="0" dy="1em">沉淀期</tspan></text></g></g></g><g class="lineWrapper"><line x1="1195" y1="234.61562500000002" x2="1195" y2="469.23125000000005" stroke-width="2" stroke="black" marker-end="url(#arrowhead)" stroke-dasharray="5,5"></line></g><g class="eventWrapper" transform="translate(1100, 367.3078125)"><g class="timeline-node section-1"><g><path id="node-undefined" class="node-bkg node-undefined" d="M0 45 v-40 q0,-5 5,-5 h180 q5,0 5,5 v45 H0 Z"></path><line class="node-line-1" x1="0" y1="50" x2="190" y2="50"></line></g><g transform="translate(95, 10)"><text dy="1em" alignment-baseline="middle" dominant-baseline="middle" text-anchor="middle"><tspan x="0" dy="1em"></tspan><tspan x="0" dy="1.1em">形成「失败档案馆」特色标签&lt;br/&gt;稳定五栏目更新节奏</tspan></text></g></g></g><g class="taskWrapper" transform="translate(1300, 167.3078125)"><g class="timeline-node section-1"><g><path id="node-undefined" class="node-bkg node-undefined" d="M0 62.3078125 v-57.3078125 q0,-5 5,-5 h180 q5,0 5,5 v62.3078125 H0 Z"></path><line class="node-line-1" x1="0" y1="67.3078125" x2="190" y2="67.3078125"></line></g><g transform="translate(95, 10)"><text dy="1em" alignment-baseline="middle" dominant-baseline="middle" text-anchor="middle"><tspan x="0" dy="1em">开花期</tspan></text></g></g></g><g class="lineWrapper"><line x1="1395" y1="234.61562500000002" x2="1395" y2="469.23125000000005" stroke-width="2" stroke="black" marker-end="url(#arrowhead)" stroke-dasharray="5,5"></line></g><g class="eventWrapper" transform="translate(1300, 367.3078125)"><g class="timeline-node section-1"><g><path id="node-undefined" class="node-bkg node-undefined" d="M0 45 v-40 q0,-5 5,-5 h180 q5,0 5,5 v45 H0 Z"></path><line class="node-line-1" x1="0" y1="50" x2="190" y2="50"></line></g><g transform="translate(95, 10)"><text dy="1em" alignment-baseline="middle" dominant-baseline="middle" text-anchor="middle"><tspan x="0" dy="1em"></tspan><tspan x="0" dy="1.1em">读者循迹复现、反向修正&lt;br/&gt;号与人生互相增值</tspan></text></g></g></g><text x="738.15234375" font-size="4ex" font-weight="bold" y="20">《游子行迹》演进时间线</text><g class="lineWrapper"><line x1="50" y1="284.615625" x2="1726.3046875" y2="284.615625" stroke-width="4" stroke="black" marker-end="url(#arrowhead)"></line></g></svg></pre>
+      <figcaption>图 2：从"项目附属品"到"人生开源仓库"的三个阶段</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- ============ 09 首期编排 ============ -->
+<section>
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="sec-num">09 — 首期编排</span>
+      <h2>头五篇，<span class="em">怎么开张</span></h2>
+      <p class="sec-lead">开张不求多，求"立住调性"。五篇覆盖五个栏目＋一次失败档案。</p>
+    </div>
+    <p>首期我想按"先立主张、再秀肌肉、后给温度"的顺序排。第一篇最重要——它要一次性把"我是谁、这号要干嘛、为什么失败要写"讲透，相当于整个仓库的 README。</p>
+    <div class="batch-list">
+      <div class="batch-item">
+        <div class="ver">v0.1<small>开张宣言</small></div>
+        <div class="desc">
+          <span class="col-tag">成长原档</span>
+          <h4>《我决定把一个死号，盘成自己的开源仓库》</h4>
+          <p>讲清转型缘起、四关键词定位、五条调性。相当于"仓库 README"，让新老读者一篇看懂这号的新活法。</p>
+        </div>
+      </div>
+      <div class="batch-item">
+        <div class="ver">v1.0<small>迭代志·首篇</small></div>
+        <div class="desc">
+          <span class="col-tag">迭代志 · #失败档案馆</span>
+          <h4>《AI 视频我做废了三版，第四版才成——全过程》</h4>
+          <p>附"版本条形图"。把每一版的目标、卡点、修正写清，确立"迭代志"的写作范式。</p>
+        </div>
+      </div>
+      <div class="batch-item">
+        <div class="ver">v8.0<small>过关记·首篇</small></div>
+        <div class="desc">
+          <span class="col-tag">过关记 · #失败档案馆</span>
+          <h4>《越南签证 1.0→8.0：八个版本踩坑全记录》</h4>
+          <p>最具传播力的实用长文。让读者照着第 8 版能办成，同时看见前 7 版怎么黄的。</p>
+        </div>
+      </div>
+      <div class="batch-item">
+        <div class="ver">v1.0<small>求真手记·首篇</small></div>
+        <div class="desc">
+          <span class="col-tag">求真手记</span>
+          <h4>《我怎么确认一件事是真的——从下 VPN 说起》</h4>
+          <p>把"下载 VPN 失败多少次、最终靠什么正确渠道成功"升华为一篇方法论：信息源如何交叉验证。</p>
+        </div>
+      </div>
+      <div class="batch-item">
+        <div class="ver">v1.0<small>行迹与城邦·首篇</small></div>
+        <div class="desc">
+          <span class="col-tag">行迹与城邦</span>
+          <h4>《我是怎么"研究"一座城的——附足迹细节》</h4>
+          <p>示范"研究报告式"旅行写法，区别于朋友圈打卡，收尾首期、带出温度。</p>
+        </div>
+      </div>
+    </div>
+    <div class="callout">
+      <span class="label">更新节奏建议</span>
+      <p>起步期不求高频，求稳定可预期：每周 1 篇，五栏目轮流坐庄，月底可加一篇「失败档案馆」合集。先跑三个月，形成肌肉记忆再提速。</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 10 行动清单 ============ -->
+<section>
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="sec-num">10 — 行动清单</span>
+      <h2>从今天起，<span class="em">可以动手的事</span></h2>
+      <p class="sec-lead">方案再好，不动手就是一张废纸。下面按顺序做即可。</p>
+    </div>
+    <ul class="check-list">
+      <li><b>定名字与简介。</b>从四个方向里选一个，改公众号名称与一句话简介。<span class="note"><br>注意改名有冷却期，确定后再改。</span></li>
+      <li><b>做账号"装修"。</b>头像、关注回复、菜单栏按五栏目＋「失败档案馆」搭建，菜单即目录。</li>
+      
+      <li><b>建一个版本记录表。</b>用表格或笔记记录每件事的版本号、卡点、修正，写作时直接调用。<span class="note"><br>这是"顺手留痕"的载体。</span></li>
+      <li><b>写第一篇开张宣言。</b>即 v0.1《我决定把一个死号，盘成自己的开源仓库》，把定位与调性一次讲透。</li>
+      <li><b>准备首篇「迭代志」素材。</b>把 AI 视频四版的截图、错误日志、修正思路整理出来，配一张版本条形图。</li>
+      <li><b>定一个可预期的更新日。</b>比如每周日晚，写进日历，当成与自己的约定。</li>
+      
+    </ul>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer>
+  <div class="wrap">
+    <div class="end-mark">游子不停，行迹不止。</div>
+    <p class="end-note">这不是一份只读的方案，而是一个可以迭代的 v1.0。等材料齐备，我再把它升到 v2.0——有真实案例、有版本条形图、有可复现步骤的那种。</p>
+    <div class="meta-line">YOUZI GROWTH PLAN · v1.0 · 个人成长号重塑方案</div>
+  </div>
+</footer>
+
+<!-- ============ SCRIPTS ============ -->
+<script src="./_shared/js/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral', securityLevel: 'loose' });</script>
+<script src="./_shared/js/echarts.min.js"></script>
+<div data-trae-edit-ui="true"><div data-trae-edit-ui="true" class="trae-browser-inspect-highlight-tag"></div><div data-trae-edit-ui="true" class="trae-browser-inspect-highlight-tag"></div><div data-trae-edit-ui="true" class="trae-browser-inspect-highlight-box"></div><div data-trae-edit-ui="true" class="trae-browser-inspect-highlight-box trae-browser-inspect-select-highlight-box"></div><div data-trae-edit-ui="true" class="trae-add-to-chat-card trae-browser-inspect-select-button" style="display: none;"><div data-trae-edit-ui="true" class="trae-add-to-chat-content"><div data-trae-edit-ui="true" class="trae-buttons-view"><button data-trae-edit-ui="true" type="button" class="trae-action-button"><span data-trae-edit-ui="true" class="trae-action-button-icon"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="none">
+    <path d="M14.3332 8.0013C14.3332 11.3346 11.8702 13.3346 7.99984 13.3346C6.8331 13.3346 5.60267 13.2116 4.56857 12.668C4.56857 12.668 3.07391 13.7639 1.6665 13.0972C2.70858 11.7228 2.44754 10.7933 2.38257 10.6161C2.37481 10.595 2.36622 10.576 2.35754 10.5552C2.26265 10.3277 1.6665 8.86419 1.6665 8.0013C1.6665 4.66797 4.12947 2.66797 7.99984 2.66797" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"></path>
+    <path d="M5.99951 7.41797C6.32157 7.41797 6.58332 7.67896 6.5835 8.00098C6.5835 8.32314 6.32168 8.58496 5.99951 8.58496C5.6775 8.58479 5.4165 8.32303 5.4165 8.00098C5.41668 7.67907 5.6776 7.41814 5.99951 7.41797ZM9.99951 7.41797C10.3216 7.41797 10.5833 7.67896 10.5835 8.00098C10.5835 8.32314 10.3217 8.58496 9.99951 8.58496C9.6775 8.58479 9.4165 8.32303 9.4165 8.00098C9.41668 7.67907 9.6776 7.41814 9.99951 7.41797Z" fill="currentColor" stroke="currentColor" stroke-width="0.5" stroke-linecap="square"></path>
+    <path d="M15.001 4L13 3L12 1L11 3L9 4L11 5L12 7L13 5L15.001 4Z" fill="currentColor"></path>
+  </svg></span><span data-trae-edit-ui="true" class="trae-action-button-title" data-i18n="commentToChat">添加评论到对话</span><span data-trae-edit-ui="true" class="trae-action-button-shortcut"><span data-trae-edit-ui="true" class="trae-shortcut-container"><svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 12 12" fill="none">
+    <path d="M3 4.5H4.5V3C4.5 2.17157 3.82843 1.5 3 1.5C2.17157 1.5 1.5 2.17157 1.5 3C1.5 3.82843 2.17157 4.5 3 4.5ZM3 4.5H9M9 4.5H7.5V3C7.5 2.17157 8.17157 1.5 9 1.5C9.82843 1.5 10.5 2.17157 10.5 3C10.5 3.82843 9.82843 4.5 9 4.5ZM9 7.5H7.5V9C7.5 9.82843 8.17157 10.5 9 10.5C9.82843 10.5 10.5 9.82843 10.5 9C10.5 8.17157 9.82843 7.5 9 7.5ZM9 7.5H3M3 7.5H4.5V9C4.5 9.82843 3.82843 10.5 3 10.5C2.17157 10.5 1.5 9.82843 1.5 9C1.5 8.17157 2.17157 7.5 3 7.5ZM4.5 4.5H7.5V7.5H4.5V4.5Z" stroke="currentColor" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round"></path>
+  </svg><span data-trae-edit-ui="true" class="trae-shortcut-key">J</span></span></span></button><div data-trae-edit-ui="true" class="trae-add-to-chat-divider"></div><button data-trae-edit-ui="true" type="button" class="trae-action-button"><span data-trae-edit-ui="true" class="trae-action-button-icon"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="none">
+    <path d="M14.3333 8.0013C14.3333 4.66797 11.8703 2.66797 7.99996 2.66797C4.12959 2.66797 1.66663 4.66797 1.66663 8.0013C1.66663 8.86419 2.26277 10.3277 2.35767 10.5552C2.36634 10.576 2.37493 10.595 2.38269 10.6161C2.44766 10.7933 2.7087 11.7228 1.66663 13.0972C3.07403 13.7639 4.5687 12.668 4.5687 12.668C5.60279 13.2116 6.83323 13.3346 7.99996 13.3346C11.8703 13.3346 14.3333 11.3346 14.3333 8.0013Z" stroke="currentColor" stroke-width="1.2" stroke-linecap="square"></path>
+    <path d="M4.99963 7.41797C5.32169 7.41797 5.58344 7.67896 5.58362 8.00098C5.58362 8.32314 5.3218 8.58496 4.99963 8.58496C4.67762 8.58479 4.41663 8.32303 4.41663 8.00098C4.4168 7.67907 4.67773 7.41814 4.99963 7.41797ZM7.99963 7.41797C8.32169 7.41797 8.58344 7.67896 8.58362 8.00098C8.58362 8.32314 8.3218 8.58496 7.99963 8.58496C7.67762 8.58479 7.41663 8.32303 7.41663 8.00098C7.4168 7.67907 7.67773 7.41814 7.99963 7.41797ZM10.9996 7.41797C11.3217 7.41797 11.5834 7.67896 11.5836 8.00098C11.5836 8.32314 11.3218 8.58496 10.9996 8.58496C10.6776 8.58479 10.4166 8.32303 10.4166 8.00098C10.4168 7.67907 10.6777 7.41814 10.9996 7.41797Z" fill="currentColor" stroke="currentColor" stroke-width="0.5" stroke-linecap="square"></path>
+  </svg></span><span data-trae-edit-ui="true" class="trae-action-button-title" data-i18n="addToChat">添加到对话</span><span data-trae-edit-ui="true" class="trae-action-button-shortcut"><span data-trae-edit-ui="true" class="trae-shortcut-container"><svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 12 12" fill="none">
+    <path d="M9.5 3V6.5C9.5 7.05228 9.05228 7.5 8.5 7.5H3M3 7.5L5 5.5M3 7.5L5 9.5" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"></path>
+  </svg></span></span></button></div></div></div><div data-trae-edit-ui="true" class="trae-browser-inspect-overlay" style="display: none;"></div></div><div data-trae-edit-ui="true" class="trae-add-to-chat-card" style="display: none; position: fixed; z-index: 90030;"><div data-trae-edit-ui="true" class="trae-add-to-chat-content"><div data-trae-edit-ui="true" class="trae-buttons-view"><button data-trae-edit-ui="true" type="button" class="trae-action-button"><span data-trae-edit-ui="true" class="trae-action-button-icon"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="none">
+    <path d="M14.3332 8.0013C14.3332 11.3346 11.8702 13.3346 7.99984 13.3346C6.8331 13.3346 5.60267 13.2116 4.56857 12.668C4.56857 12.668 3.07391 13.7639 1.6665 13.0972C2.70858 11.7228 2.44754 10.7933 2.38257 10.6161C2.37481 10.595 2.36622 10.576 2.35754 10.5552C2.26265 10.3277 1.6665 8.86419 1.6665 8.0013C1.6665 4.66797 4.12947 2.66797 7.99984 2.66797" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"></path>
+    <path d="M5.99951 7.41797C6.32157 7.41797 6.58332 7.67896 6.5835 8.00098C6.5835 8.32314 6.32168 8.58496 5.99951 8.58496C5.6775 8.58479 5.4165 8.32303 5.4165 8.00098C5.41668 7.67907 5.6776 7.41814 5.99951 7.41797ZM9.99951 7.41797C10.3216 7.41797 10.5833 7.67896 10.5835 8.00098C10.5835 8.32314 10.3217 8.58496 9.99951 8.58496C9.6775 8.58479 9.4165 8.32303 9.4165 8.00098C9.41668 7.67907 9.6776 7.41814 9.99951 7.41797Z" fill="currentColor" stroke="currentColor" stroke-width="0.5" stroke-linecap="square"></path>
+    <path d="M15.001 4L13 3L12 1L11 3L9 4L11 5L12 7L13 5L15.001 4Z" fill="currentColor"></path>
+  </svg></span><span data-trae-edit-ui="true" class="trae-action-button-title" data-i18n="commentToChat">添加评论到对话</span><span data-trae-edit-ui="true" class="trae-action-button-shortcut"><span data-trae-edit-ui="true" class="trae-shortcut-container"><svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 12 12" fill="none">
+    <path d="M3 4.5H4.5V3C4.5 2.17157 3.82843 1.5 3 1.5C2.17157 1.5 1.5 2.17157 1.5 3C1.5 3.82843 2.17157 4.5 3 4.5ZM3 4.5H9M9 4.5H7.5V3C7.5 2.17157 8.17157 1.5 9 1.5C9.82843 1.5 10.5 2.17157 10.5 3C10.5 3.82843 9.82843 4.5 9 4.5ZM9 7.5H7.5V9C7.5 9.82843 8.17157 10.5 9 10.5C9.82843 10.5 10.5 9.82843 10.5 9C10.5 8.17157 9.82843 7.5 9 7.5ZM9 7.5H3M3 7.5H4.5V9C4.5 9.82843 3.82843 10.5 3 10.5C2.17157 10.5 1.5 9.82843 1.5 9C1.5 8.17157 2.17157 7.5 3 7.5ZM4.5 4.5H7.5V7.5H4.5V4.5Z" stroke="currentColor" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round"></path>
+  </svg><span data-trae-edit-ui="true" class="trae-shortcut-key">J</span></span></span></button><div data-trae-edit-ui="true" class="trae-add-to-chat-divider"></div><button data-trae-edit-ui="true" type="button" class="trae-action-button"><span data-trae-edit-ui="true" class="trae-action-button-icon"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="none">
+    <path d="M14.3333 8.0013C14.3333 4.66797 11.8703 2.66797 7.99996 2.66797C4.12959 2.66797 1.66663 4.66797 1.66663 8.0013C1.66663 8.86419 2.26277 10.3277 2.35767 10.5552C2.36634 10.576 2.37493 10.595 2.38269 10.6161C2.44766 10.7933 2.7087 11.7228 1.66663 13.0972C3.07403 13.7639 4.5687 12.668 4.5687 12.668C5.60279 13.2116 6.83323 13.3346 7.99996 13.3346C11.8703 13.3346 14.3333 11.3346 14.3333 8.0013Z" stroke="currentColor" stroke-width="1.2" stroke-linecap="square"></path>
+    <path d="M4.99963 7.41797C5.32169 7.41797 5.58344 7.67896 5.58362 8.00098C5.58362 8.32314 5.3218 8.58496 4.99963 8.58496C4.67762 8.58479 4.41663 8.32303 4.41663 8.00098C4.4168 7.67907 4.67773 7.41814 4.99963 7.41797ZM7.99963 7.41797C8.32169 7.41797 8.58344 7.67896 8.58362 8.00098C8.58362 8.32314 8.3218 8.58496 7.99963 8.58496C7.67762 8.58479 7.41663 8.32303 7.41663 8.00098C7.4168 7.67907 7.67773 7.41814 7.99963 7.41797ZM10.9996 7.41797C11.3217 7.41797 11.5834 7.67896 11.5836 8.00098C11.5836 8.32314 11.3218 8.58496 10.9996 8.58496C10.6776 8.58479 10.4166 8.32303 10.4166 8.00098C10.4168 7.67907 10.6777 7.41814 10.9996 7.41797Z" fill="currentColor" stroke="currentColor" stroke-width="0.5" stroke-linecap="square"></path>
+  </svg></span><span data-trae-edit-ui="true" class="trae-action-button-title" data-i18n="addToChat">添加到对话</span><span data-trae-edit-ui="true" class="trae-action-button-shortcut"><span data-trae-edit-ui="true" class="trae-shortcut-container"><svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 12 12" fill="none">
+    <path d="M9.5 3V6.5C9.5 7.05228 9.05228 7.5 8.5 7.5H3M3 7.5L5 5.5M3 7.5L5 9.5" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"></path>
+  </svg></span></span></button></div></div></div><div data-trae-edit-ui="true" class="trae-image-download-btn" title="Download image" style="position: fixed; display: none; align-items: center; justify-content: center; width: 28px; height: 28px; border-radius: 6px; background: var(--trae-bg-menu, #222427); border: 1px solid var(--trae-border-l2, rgba(255,255,255,0.12)); box-shadow: var(--trae-floating-shadow, 0px 2px 8px 0px rgba(0,0,0,0.2)); color: var(--trae-icon-default, #f5f9fe); cursor: pointer; z-index: 89990; transition: background 0.15s; pointer-events: auto;"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <path d="M8 2v8m0 0L5 7m3 3l3-3M3 12h10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+    </svg></div></body></html>
